@@ -36,3 +36,14 @@
 - Domain set to https://littlebeginnings.pk (canonical, sitemap, robots, schema).
 - Vercel: vercel.json (written by build) = cleanUrls, trailingSlash, 121 redirects from old .html addresses, cache + security headers. .vercelignore skips dist-local.
 - Blog share (WhatsApp) links now use the clean URL instead of blog-xxx.html.
+
+# v27
+- Google Search Console verification meta tag added to every page head.
+- Baby Rompers category tile now shows a romper (Bodysuit Rose White); Baby Towels tile shows the hooded towel with baby; Bath Essentials tile shows the brown karhai towel. No repeated picture among the category/collection tiles on the home page.
+- Body Vest Pack Rose XL: removed 4 duplicate photos inside its own gallery; romper photo is first now.
+
+# v28
+- Home reviews section: heading "Our Happy Customers" (shown only when real reviews are added in config.js), product link under each review, product-page review schema from real reviews. Same look as before. No reviews were written or invented.
+
+# v29
+- 'View all sale items' button (and every dark .btn-navy link button) now has white text, no underline.

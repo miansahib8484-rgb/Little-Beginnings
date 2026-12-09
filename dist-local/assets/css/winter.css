@@ -191,3 +191,12 @@ html.snow-on .snow-toggle i{animation:spin 9s linear infinite}
 .mnav-sub a{text-decoration:none;display:block;padding:.7rem 1rem .7rem 1.75rem;color:var(--plum);border-top:1px solid rgba(46,34,39,.06)}
 .mnav-sub a:hover{background:#fff}
 .mnav-sub small{display:block;padding:.85rem 1rem .25rem 1.75rem;font-weight:700;font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:#8C7A82}
+
+/* ---------- reviews: product line under the name ---------- */
+.rev-card figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .35rem}
+.rev-prod{flex-basis:100%;margin-top:.45rem;font-size:.82rem;font-weight:600;color:var(--champ-d);text-decoration:none}.rev-prod i{margin-right:.35rem}.rev-prod:hover{color:var(--plum)}
+.rev-card blockquote{color:#4F4048}
+
+/* dark buttons always have white text (e.g. "View all sale items") */
+a.btn-navy,a.btn-navy:hover,a.btn-navy:focus,a.btn-dark,a.btn-dark:hover{color:#fff;text-decoration:none}
+a.btn.btn-navy,a.btn.btn-navy:hover,a.btn.btn-navy:focus{color:#fff!important;text-decoration:none!important}

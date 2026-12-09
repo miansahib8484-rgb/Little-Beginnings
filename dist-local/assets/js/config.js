@@ -20,7 +20,9 @@ var SITE = {
   googleReviewUrl: "",     // paste your Google Business "write a review" link to show a Review on Google button
   // Add ONLY genuine customer reviews (with their permission). They show on the homepage after: node build.js
   // Format: { name: "Ayesha K.", city: "Lahore", rating: 5, title: "Very soft towel", text: "Their own words", date: "Nov 2026", verified: true }
-  reviews: [],
+  // Optional: product: "bath-towel-pata" (the product slug) shows a "Bought: ..." link under the review and adds the review to that product page's schema.
+  // The review text can be English or Roman Urdu. Use the customer's own meaning; do not invent reviews, names or ratings.
+reviews: [],
   // Screenshots of REAL customer messages/reviews (with permission): put the image files in assets/images/reviews/ and list them here, e.g. ["assets/images/reviews/r1.jpg"]
   reviewShots: [],
   story: [],               // optional: your own About text, one string per paragraph. Leave empty to use the short default.

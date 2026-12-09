@@ -56,3 +56,10 @@ Format: `LB-YYMMDD-XXXX` (date + 4 random characters, e.g. LB-261128-K7QM). Gene
 - In Vercel: import the project, leave the framework as "Other". Build command `node build.js`, output directory `dist` (already in vercel.json).
 - Add both `littlebeginnings.pk` and `www.littlebeginnings.pk` in Project > Domains and make the one without www the primary (the sitemap and canonicals use `https://littlebeginnings.pk`).
 - `dist-local/` is only for opening the site from a folder on your computer. It is ignored by Vercel (`.vercelignore`).
+
+## Customer reviews ("Our Happy Customers")
+- The home page section shows up as **Our Happy Customers** only when `SITE.reviews` in `assets/js/config.js` has real reviews. With no reviews it keeps the normal "Parents trust Little Beginnings" block, so the site never claims reviews it does not have.
+- Each review: `{ name, city, rating, title, text, date, verified, product }`. `text` can be English or Roman Urdu, in the customer's own meaning. `product` is the product slug (optional): it shows a "Bought: ..." link and adds the review to that product's search schema.
+- Only add genuine reviews from real customers, with their permission. Do not write reviews for customers.
+- WhatsApp screenshots of real feedback can go in `assets/images/reviews/` and be listed in `reviewShots`.
+- After editing: `node build.js` and `node build.js --local`.
