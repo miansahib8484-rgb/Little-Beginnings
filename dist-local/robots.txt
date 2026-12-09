@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://littlebeginnings.pk/sitemap.xml

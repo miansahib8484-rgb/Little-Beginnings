@@ -1,0 +1,663 @@
+{
+  "buildCommand": "node build.js",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shop.html",
+      "destination": "/shop/",
+      "permanent": true
+    },
+    {
+      "source": "/category-bath-towels.html",
+      "destination": "/baby-towels/bath-towels/",
+      "permanent": true
+    },
+    {
+      "source": "/category-roll-towels.html",
+      "destination": "/baby-towels/roll-towels/",
+      "permanent": true
+    },
+    {
+      "source": "/category-baby-towels.html",
+      "destination": "/baby-towels/",
+      "permanent": true
+    },
+    {
+      "source": "/category-baby-vests.html",
+      "destination": "/baby-vests/",
+      "permanent": true
+    },
+    {
+      "source": "/category-baby-rompers.html",
+      "destination": "/baby-rompers/",
+      "permanent": true
+    },
+    {
+      "source": "/product-gift-pack-5pc-mbg.html",
+      "destination": "/products/gift-pack-5pc-mbg/",
+      "permanent": true
+    },
+    {
+      "source": "/product-jhabla-3pcs-plain-karhai.html",
+      "destination": "/products/jhabla-3pcs-plain-karhai/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-chic.html",
+      "destination": "/products/super-soft-chic/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-shawl-karhai.html",
+      "destination": "/products/super-soft-shawl-karhai/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-karhai.html",
+      "destination": "/products/baby-towel-karhai/",
+      "permanent": true
+    },
+    {
+      "source": "/category-new-arrivals.html",
+      "destination": "/new-arrivals/",
+      "permanent": true
+    },
+    {
+      "source": "/category-embroidered-towels.html",
+      "destination": "/baby-towels/embroidered-towels/",
+      "permanent": true
+    },
+    {
+      "source": "/category-newborn-essentials.html",
+      "destination": "/newborn-essentials/",
+      "permanent": true
+    },
+    {
+      "source": "/category-baby-clothing.html",
+      "destination": "/baby-clothing/",
+      "permanent": true
+    },
+    {
+      "source": "/category-bath-essentials.html",
+      "destination": "/bath-essentials/",
+      "permanent": true
+    },
+    {
+      "source": "/category-gift-sets.html",
+      "destination": "/gift-sets/",
+      "permanent": true
+    },
+    {
+      "source": "/category-sale.html",
+      "destination": "/sale/",
+      "permanent": true
+    },
+    {
+      "source": "/same-day-delivery.html",
+      "destination": "/same-day-delivery/",
+      "permanent": true
+    },
+    {
+      "source": "/dha-lahore.html",
+      "destination": "/delivery/punjab/lahore/dha/",
+      "permanent": true
+    },
+    {
+      "source": "/gulberg-lahore.html",
+      "destination": "/delivery/punjab/lahore/gulberg/",
+      "permanent": true
+    },
+    {
+      "source": "/model-town-lahore.html",
+      "destination": "/delivery/punjab/lahore/model-town/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-areas.html",
+      "destination": "/delivery/",
+      "permanent": true
+    },
+    {
+      "source": "/baby-shower-gifts-lahore.html",
+      "destination": "/gifts/baby-shower-gifts-lahore/",
+      "permanent": true
+    },
+    {
+      "source": "/newborn-gift-hospital-visit-lahore.html",
+      "destination": "/gifts/newborn-gift-hospital-visit-lahore/",
+      "permanent": true
+    },
+    {
+      "source": "/category-hospital-bag.html",
+      "destination": "/hospital-bag/",
+      "permanent": true
+    },
+    {
+      "source": "/bachon-ke-kapre-lahore.html",
+      "destination": "/urdu/bachon-ke-kapre-lahore/",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-how-to-choose-a-baby-towel.html",
+      "destination": "/guides/baby-towel-kaisa-lena-chahiye/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-how-to-wash-baby-towels-and-clothes.html",
+      "destination": "/guides/baby-towel-kaise-wash-karein/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-vest-size-and-fabric-guide.html",
+      "destination": "/guides/baby-vest-size-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/size-guide.html",
+      "destination": "/size-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/category-summer-collection.html",
+      "destination": "/summer-collection/",
+      "permanent": true
+    },
+    {
+      "source": "/nawzaida-bache-ka-saman.html",
+      "destination": "/urdu/nawzaida-bache-ka-saman/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-bath-time-essentials.html",
+      "destination": "/guides/baby-bath-time-essentials/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-gift-ideas-towels-and-clothing.html",
+      "destination": "/gifts/baby-shower-gift-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-summer-baby-clothing-tips-pakistan.html",
+      "destination": "/seasons/newborn-summer-clothes-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-hospital-bag-checklist-pakistan.html",
+      "destination": "/hospital-bag/newborn-hospital-bag-checklist-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-how-many-clothes-does-a-newborn-need.html",
+      "destination": "/guides/newborn-ko-kitne-kapre-chahiye/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-best-fabric-for-newborn-baby-skin.html",
+      "destination": "/guides/baby-clothes-fabric-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-normal-delivery-baby-bag-checklist.html",
+      "destination": "/hospital-bag/normal-delivery-baby-bag-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-c-section-baby-bag-checklist.html",
+      "destination": "/hospital-bag/c-section-baby-bag-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-hospital-bag-towels-vests.html",
+      "destination": "/hospital-bag/hospital-bag-towels-vests/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-8th-month-newborn-shopping-list.html",
+      "destination": "/hospital-bag/8th-month-newborn-shopping-list/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-going-home-outfit.html",
+      "destination": "/hospital-bag/baby-going-home-outfit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-ko-kitne-towel-chahiye.html",
+      "destination": "/guides/newborn-ko-kitne-towel-chahiye/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-roll-towel-kya-hota-hai.html",
+      "destination": "/guides/roll-towel-kya-hota-hai/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-embroidered-baby-towel-care.html",
+      "destination": "/guides/embroidered-baby-towel-care/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-towel-detergent.html",
+      "destination": "/guides/baby-towel-detergent/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-ko-kitne-vest-chahiye.html",
+      "destination": "/guides/newborn-ko-kitne-vest-chahiye/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-vest-shrink-se-kaise-bachayen.html",
+      "destination": "/guides/baby-vest-shrink-se-kaise-bachayen/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-romper-kaise-chunein.html",
+      "destination": "/guides/baby-romper-kaise-chunein/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-vest-kaise-wash-karein.html",
+      "destination": "/guides/baby-vest-kaise-wash-karein/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-suit-yellow-striped.html",
+      "destination": "/products/baby-suit-yellow-striped/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-suit-blue-striped.html",
+      "destination": "/products/baby-suit-blue-striped/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-suit-mint-prince.html",
+      "destination": "/products/baby-suit-mint-prince/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-suit-beige-prince.html",
+      "destination": "/products/baby-suit-beige-prince/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-chic-peach.html",
+      "destination": "/products/super-soft-chic-peach/",
+      "permanent": true
+    },
+    {
+      "source": "/product-jhabla-3pcs-plain-karhai-mint.html",
+      "destination": "/products/jhabla-3pcs-plain-karhai-mint/",
+      "permanent": true
+    },
+    {
+      "source": "/product-jhabla-3pcs-plain-karhai-pink.html",
+      "destination": "/products/jhabla-3pcs-plain-karhai-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-shawl-karhai-pink-bear.html",
+      "destination": "/products/super-soft-shawl-karhai-pink-bear/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-shawl-karhai-beige-bear.html",
+      "destination": "/products/super-soft-shawl-karhai-beige-bear/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-shawl-karhai-navy-rabbit.html",
+      "destination": "/products/super-soft-shawl-karhai-navy-rabbit/",
+      "permanent": true
+    },
+    {
+      "source": "/product-super-soft-shawl-karhai-cars.html",
+      "destination": "/products/super-soft-shawl-karhai-cars/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-vest-colour-xl-xxl.html",
+      "destination": "/products/baby-vest-colour-xl-xxl/",
+      "permanent": true
+    },
+    {
+      "source": "/product-pack-body-vest-rose-xl-green.html",
+      "destination": "/products/pack-body-vest-rose-xl-green/",
+      "permanent": true
+    },
+    {
+      "source": "/product-pack-body-vest-rose-orange.html",
+      "destination": "/products/pack-body-vest-rose-orange/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-vest-colour.html",
+      "destination": "/products/baby-vest-colour/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-vest-colour-mint.html",
+      "destination": "/products/baby-vest-colour-mint/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-vest-colour-peach.html",
+      "destination": "/products/baby-vest-colour-peach/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-vest-colour-grey.html",
+      "destination": "/products/baby-vest-colour-grey/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bodysuit-rose-white.html",
+      "destination": "/products/bodysuit-rose-white/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-embroidery.html",
+      "destination": "/products/baby-towel-embroidery/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-jacquard.html",
+      "destination": "/products/baby-towel-jay-card/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-embroidery-green.html",
+      "destination": "/products/baby-towel-embroidery-green/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-embroidery-orange.html",
+      "destination": "/products/baby-towel-embroidery-orange/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-embroidery-brown.html",
+      "destination": "/products/baby-towel-embroidery-brown/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-embroidery-blue.html",
+      "destination": "/products/baby-towel-embroidery-blue/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-embroidery-multi-stripe.html",
+      "destination": "/products/baby-towel-embroidery-multi-stripe/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-karhai-brown.html",
+      "destination": "/products/baby-towel-karhai-brown/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-karhai-sky-blue.html",
+      "destination": "/products/baby-towel-karhai-sky-blue/",
+      "permanent": true
+    },
+    {
+      "source": "/product-baby-towel-karhai-rose.html",
+      "destination": "/products/baby-towel-karhai-rose/",
+      "permanent": true
+    },
+    {
+      "source": "/product-roll-towel.html",
+      "destination": "/products/roll-towel/",
+      "permanent": true
+    },
+    {
+      "source": "/product-romal-honey.html",
+      "destination": "/products/romal-honey/",
+      "permanent": true
+    },
+    {
+      "source": "/product-romal-rose.html",
+      "destination": "/products/romal-rose/",
+      "permanent": true
+    },
+    {
+      "source": "/product-romal-mbg.html",
+      "destination": "/products/romal-mbg/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-pata.html",
+      "destination": "/products/bath-towel-pata/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-multi-light.html",
+      "destination": "/products/bath-towel-multi-light/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-multi-dark.html",
+      "destination": "/products/bath-towel-multi-dark/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-pata-pink.html",
+      "destination": "/products/bath-towel-pata-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-pata-purple.html",
+      "destination": "/products/bath-towel-pata-purple/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-pata-orange.html",
+      "destination": "/products/bath-towel-pata-orange/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-pata-green.html",
+      "destination": "/products/bath-towel-pata-green/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-multi-light-green.html",
+      "destination": "/products/bath-towel-multi-light-green/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-multi-light-purple.html",
+      "destination": "/products/bath-towel-multi-light-purple/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-multi-dark-blue.html",
+      "destination": "/products/bath-towel-multi-dark-blue/",
+      "permanent": true
+    },
+    {
+      "source": "/product-bath-towel-multi-dark-pink.html",
+      "destination": "/products/bath-towel-multi-dark-pink/",
+      "permanent": true
+    },
+    {
+      "source": "/category-multicolor-towels.html",
+      "destination": "/baby-towels/multicolor-towels/",
+      "permanent": true
+    },
+    {
+      "source": "/category-colour-vests.html",
+      "destination": "/baby-vests/colour-vests/",
+      "permanent": true
+    },
+    {
+      "source": "/category-xl-xxl-vests.html",
+      "destination": "/baby-vests/xl-xxl-vests/",
+      "permanent": true
+    },
+    {
+      "source": "/info-returns.html",
+      "destination": "/returns-exchange/",
+      "permanent": true
+    },
+    {
+      "source": "/info-shipping.html",
+      "destination": "/shipping-delivery/",
+      "permanent": true
+    },
+    {
+      "source": "/info-quality.html",
+      "destination": "/fabric-care/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-punjab.html",
+      "destination": "/delivery/punjab/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-lahore.html",
+      "destination": "/delivery/punjab/lahore/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-sindh.html",
+      "destination": "/delivery/sindh/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-khyber-pakhtunkhwa.html",
+      "destination": "/delivery/khyber-pakhtunkhwa/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-balochistan.html",
+      "destination": "/delivery/balochistan/",
+      "permanent": true
+    },
+    {
+      "source": "/delivery-islamabad.html",
+      "destination": "/delivery/islamabad/",
+      "permanent": true
+    },
+    {
+      "source": "/gift-under-2000.html",
+      "destination": "/gifts/baby-gift-under-2000/",
+      "permanent": true
+    },
+    {
+      "source": "/reviews.html",
+      "destination": "/reviews/",
+      "permanent": true
+    },
+    {
+      "source": "/cart.html",
+      "destination": "/cart/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout.html",
+      "destination": "/checkout/",
+      "permanent": true
+    },
+    {
+      "source": "/thank-you.html",
+      "destination": "/thank-you/",
+      "permanent": true
+    },
+    {
+      "source": "/info-faqs.html",
+      "destination": "/faq/",
+      "permanent": true
+    },
+    {
+      "source": "/info-our-story.html",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/info-privacy.html",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/info-terms.html",
+      "destination": "/terms-conditions/",
+      "permanent": true
+    },
+    {
+      "source": "/track-order.html",
+      "destination": "/track-order/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(photos|images)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ]
+}

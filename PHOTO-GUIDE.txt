@@ -1,0 +1,14 @@
+HOW TO TAKE PRODUCT PHOTOS WITH A PHONE (about 30 minutes for all products)
+
+1. Light: put a table next to a window in the daytime. No flash. No yellow room light.
+2. Background: a plain white or very light grey bedsheet or a big sheet of paper.
+3. Shots for each product (see photos-needed.txt for exact file names):
+   - Photo 1: the whole product laid flat, shot straight from above, centered.
+   - Photo 2: close-up of the fabric, stitching, border or embroidery.
+   - Photo 3: folded, rolled, or on a hanger / on a baby (any other angle).
+4. Hold the phone upright (portrait). Keep some empty space around the product.
+5. Rename the files exactly as listed, copy them into assets/photos/, then run: node build.js
+6. Banners (home page): 3 wide photos, about 1600 x 650 px, named banner-1.jpg, banner-2.jpg, banner-3.jpg.
+   Optional: feature-1.jpg for the Featured Collection block.
+
+Until a photo is added, that product shows a plain grey tile with its name.

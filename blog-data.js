@@ -1,0 +1,227 @@
+// Blog articles (used by build.js). Blocks: P(text) H(heading) UL([items]).  Edit freely, then run: node build.js
+// Fields: slug, icon, cat, title, desc, products, takeaways, body, faq, ref (optional [label, url]).
+// Rules: no medical claims, no invented experience. Reading time is calculated automatically.
+const P = (t) => ["p", t], H = (t) => ["h", t], UL = (a) => ["ul", a];
+const HC = ["HealthyChildren.org, from the American Academy of Pediatrics", "https://www.healthychildren.org/"];
+module.exports = [
+  {
+    slug: "how-to-choose-a-baby-towel", icon: "bi-droplet", cat: "Buying guides",
+    title: "How to Choose a Baby Towel", desc: "What to check before buying a baby towel: fabric, size, borders, embroidery and jacquard, and how many towels a new baby really needs.",
+    products: ["baby-towel-embroidery", "baby-towel-jacquard", "bath-towel-pata"],
+    takeaways: ["Look for soft cotton terry that feels gentle on your cheek.", "Embroidery is stitched on, jacquard is woven in, and a pata is a plain border.", "Two towels per baby is a practical minimum: one in use, one spare.", "Wash a new towel once on its own before using it."],
+    body: [
+      P("A baby towel looks like a simple purchase, and it mostly is. But a rough or thin towel makes bath time harder for everyone, while a good one makes the drying part calm and quick. Here is what to check before you buy."),
+      H("Start with the fabric"),
+      P("Cotton terry is the usual choice for towels, and for good reason. The fabric is made of small loops that hold water, so you can dry a baby with a gentle pat instead of rubbing. Rub the towel on your cheek or the inside of your wrist. If it feels scratchy, or the loops look thin and flat, choose another one."),
+      H("Pata, embroidery or jacquard?"),
+      P("These three words describe how a towel is finished, and they change the look more than the use."),
+      UL(["Pata: a plain towel with a contrast border at both ends. A classic style that suits everyday use.", "Embroidery: a motif is stitched onto the towel. It looks gift-ready, so it is popular for baby showers. Check the back of the stitching for loose threads before you buy.", "Jacquard (often called jay card): the pattern is woven into the fabric, not added on top. It gives a textured, quiet look that stays through repeated washing."]),
+      P("All three can be soft and absorbent. Choose by the look you like and by whether you are buying for your own baby or as a gift."),
+      H("Size: big enough to wrap the baby"),
+      P("A useful test is whether the towel can wrap the whole baby with a little left over. Very large, very thick towels can feel heavy and take longer to dry between uses. If you are unsure about the exact measurements of a product, ask before you order."),
+      H("How many towels do you need?"),
+      P("Most families do well with at least two baby towels: one in use and one clean and dry for the next bath. A roll towel or a bath towel is useful as an extra for the changing area, for wiping hands and faces, or for the hospital bag."),
+      H("Colour and washing"),
+      P("Light colours show a clean towel at its best. Darker or multi-colour towels hide everyday marks, but they should be washed separately for the first few washes. Wash any new towel once on its own before using it, with a gentle detergent and without bleach, and dry it completely before folding."),
+      H("A short buying checklist"),
+      UL(["The fabric feels soft on your skin.", "The loops are even and dense, not thin patches.", "The border, stitching or pattern is neat.", "The size is enough to wrap your baby.", "You have a second towel for when the first is damp."]),
+      P("Our baby towels, bath towels and roll towel are listed with their fabric and care details, so you can compare them on one page.")
+    ],
+    faq: [["What is the softest towel for a newborn?", "Look for soft cotton terry and test it against your cheek. Our embroidered and jacquard baby towels are made with delicate skin in mind."], ["What does jacquard mean?", "Jacquard is a design woven into the fabric. It is not printed or stitched on top, which is why the pattern stays through washing."], ["How many baby towels should I buy?", "At least two, so that one is always clean and dry."], ["Should I wash a new towel first?", "Yes. Wash it once on its own before the first use."]]
+  },
+  {
+    slug: "how-to-wash-baby-towels-and-clothes", icon: "bi-droplet-half", cat: "Care guides",
+    title: "How to Wash Baby Towels and Clothes", desc: "A simple washing routine for baby towels, vests and rompers: the first wash, detergent, water temperature, drying and how to keep cotton soft.",
+    products: ["baby-vest-colour", "bodysuit-rose-white", "baby-towel-jacquard"],
+    takeaways: ["Wash all new baby items once before the first use.", "Use a gentle detergent and skip the bleach.", "Wash dark and multi-colour items separately at first.", "Dry fully before folding, and always follow the care label."],
+    body: [
+      P("Baby clothes and towels are washed often, so the way you wash them decides how soft they stay. The routine below is simple, and it works for cotton items like vests, rompers and terry towels. Always read the care label on the item first. If the label says something different, follow the label."),
+      H("Before the first use"),
+      P("New items can carry dust from packing and handling. Wash every new towel, vest and romper once before your baby wears or uses it. Wash them on their own, not with the rest of the family laundry."),
+      H("Choose a gentle detergent"),
+      P("Pick a mild detergent and use the amount written on the pack. More detergent does not clean better, and leftover residue can make cotton feel stiff. Avoid bleach. If your baby has sensitive skin, ask your doctor which detergent suits you."),
+      H("Sort by colour"),
+      UL(["Whites together: plain white vests and light towels.", "Lights together: pale colours and assorted pastels.", "Darks and multi-colour items on their own for the first few washes, so colour does not spread."]),
+      H("Water, cycle and drying"),
+      P("A cold or lukewarm, gentle cycle is a good default for cotton baby clothes. Very hot water can shrink cotton and wear out the fabric faster. After washing, dry items fully before folding. Damp clothes stored in a drawer can smell musty. Sun-drying is common and works well for many fabrics. For darker colours, drying in the shade helps them keep their look."),
+      H("Looking after towels"),
+      P("Terry towels stay absorbent when they are not coated in softener or detergent residue. Shake the towel out after washing to lift the loops. Do not overload the machine, because towels need room to rinse properly."),
+      H("Stains"),
+      P("Rinse a stain with cool water as soon as you can, then wash as usual. Rubbing hard can damage cotton, so be gentle. Avoid strong stain removers on baby clothes unless the label allows it."),
+      H("A quick routine to follow"),
+      UL(["Check the care label.", "Sort by colour.", "Gentle cycle, mild detergent, no bleach.", "Rinse well.", "Dry completely.", "Fold and store in a clean, dry place."])
+    ],
+    faq: [["Can I wash baby clothes with adult clothes?", "It is better to wash new baby items on their own first. After that, many parents continue with a separate load, using a mild detergent."], ["Should I use fabric softener?", "Softener can leave a coating on towels and reduce how well they absorb. Many parents skip it for towels."], ["Why did my towel feel stiff after washing?", "Too much detergent, hard water or drying without shaking the towel can cause stiffness. Use less detergent, rinse well and shake the towel out."], ["How do I stop colours spreading?", "Wash dark and multi-colour items separately for the first few washes."]]
+  },
+  {
+    slug: "baby-vest-size-and-fabric-guide", icon: "bi-rulers", cat: "Buying guides",
+    title: "Choosing a Baby Vest: Size and Fabric", desc: "How a baby vest should fit, what to check in the fabric and neckline, and when to choose the bigger size for a fast-growing baby.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour", "baby-vest-colour-xl-xxl"],
+    takeaways: ["If your baby is between two sizes, take the larger one.", "Combed cotton is smooth and breathable.", "A soft neckline and armholes make dressing easier.", "Buy several vests: newborns can change more than once a day."],
+    body: [
+      P("The vest is the layer a baby wears most. It goes under rompers, under sweaters and, in warm weather, on its own. Because it sits against the skin all day, fit and fabric matter more here than on almost any other item."),
+      H("The fabric: why combed cotton"),
+      P("Cotton is breathable, and combed cotton goes through an extra step that removes shorter fibres, leaving a smoother, finer yarn. The result is a fabric that feels soft on skin and holds up to repeated washing. Our colour and white vests are made from combed cotton."),
+      H("How a baby vest should fit"),
+      P("A good fit is snug enough to stay in place but loose enough to move in. Check these points:"),
+      UL(["The neckline stretches over the head without pulling at the ears or face.", "The armholes do not leave marks on the skin.", "The vest is long enough to stay tucked in when the baby kicks.", "There is a little room at the chest and tummy."]),
+      H("Sizes at Little Beginnings"),
+      P("Our baby vests come in S, M and L, and the colour vest is also available in XL and XXL for bigger babies. Sizes are not standard across brands, so use your baby's weight and how quickly they are growing as a guide. If you are not sure, message your baby's age and weight on WhatsApp."),
+      H("When to take the larger size"),
+      P("Choose the larger size if your baby is between two sizes. Cotton can shrink slightly after washing, and babies grow quickly, so a vest that fits perfectly today may feel tight within weeks. A vest that is a little roomy is easy to put on, while one that is too tight is hard to wear."),
+      H("White or colour?"),
+      P("A plain white vest goes under every outfit, and stains are easy to see and treat. Coloured vests hide small marks and add variety. Many parents buy both."),
+      H("How many vests?"),
+      P("In the first weeks a baby may need a change of vest more than once a day. Four to six vests is a common starting point, and you can add more as you learn your own routine. Our hospital bag checklist has a full packing list.")
+    ],
+    faq: [["Which vest size should I choose for a newborn?", "Start with your baby's weight and take the larger size if you are between two. You can message us your baby's age and weight for a suggestion."], ["Do vests shrink after washing?", "Cotton can shrink slightly. This is one reason to choose the larger size when in doubt."], ["Is white or coloured better?", "White goes with everything. Colours hide marks. Both are comfortable, so it depends on your preference."], ["Can bigger babies wear these vests?", "Yes. The colour vest is available in XL and XXL for bigger babies."]]
+  },
+  {
+    slug: "newborn-bath-time-essentials", icon: "bi-check2-square", cat: "Newborn care",
+    title: "Newborn Bath Time Checklist", desc: "A simple bath time checklist for new parents: towels, a change of clothes and everything to keep within reach before you start.",
+    products: ["baby-towel-embroidery", "baby-vest-colour", "bodysuit-rose-white"],
+    takeaways: ["Prepare everything before the baby is undressed.", "Keep one hand on your baby, and never leave them alone in water.", "Have a warm, dry towel ready to wrap straight away.", "Dress in a vest and romper that are easy to put on."],
+    body: [
+      P("Bath time is much calmer when everything is ready before it starts. A newborn can get cold quickly once undressed and wet, and you will not want to leave the room to look for a towel. Use this checklist to set up in advance."),
+      H("Before you begin"),
+      UL(["Choose a warm room without a draught.", "Lay out a clean towel, a clean vest and a romper, with the romper snaps open.", "Keep a spare towel nearby in case the first gets wet.", "Bring any wash items and a clean nappy within reach.", "Check the water temperature with your wrist or elbow."]),
+      P("For guidance on bathing a newborn safely, including water temperature and how often to bathe, speak with your baby's doctor or read advice from a trusted paediatric source."),
+      H("The towel"),
+      P("A soft cotton terry towel is the most useful item at bath time. Lay it flat where you can reach it, and wrap the baby as soon as you lift them out. Pat dry gently, especially in the folds of the neck, arms and legs. A baby towel with an embroidered or jacquard design looks lovely, but any soft, clean towel works."),
+      H("The change of clothes"),
+      P("Choose clothes that are quick to put on. A cotton vest goes on first, then a romper with snap buttons, which you can fasten from the bottom up without pulling anything over the head."),
+      H("Safety basics"),
+      UL(["Never leave a baby alone in the bath, even for a moment.", "Keep one hand on your baby at all times.", "Empty the tub after use and keep towels and clothes out of splashes until you need them."]),
+      H("After the bath"),
+      P("Wrap, dry, dress and cuddle. Hang the used towel to dry fully so it is fresh for the next bath, and keep a second towel ready. Having two towels in rotation makes a big difference."),
+      H("A one-minute checklist"),
+      UL(["Warm room", "Towel within reach", "Vest and romper laid out", "Nappy ready", "Water checked", "Spare towel nearby"])
+    ],
+    ref: HC,
+    faq: [["How many towels do I need for a newborn?", "Two baby towels is a practical minimum: one in use and one clean and dry."], ["What should I dress a newborn in after the bath?", "A soft cotton vest and a romper with snap buttons are easy to put on quickly."], ["How often should I bathe my newborn?", "This depends on your baby, so ask your doctor for advice that suits your family."], ["What is the safest way to keep the baby warm after the bath?", "Wrap the baby in a dry towel straight away and dress them in a room without a draught."]]
+  },
+  {
+    slug: "baby-gift-ideas-towels-and-clothing", icon: "bi-gift", cat: "Gifts",
+    title: "Baby Gift Ideas: Towels and Clothing", desc: "Gift ideas for a new baby in Pakistan: soft towels, vests and rompers that parents will use every single day, with budget-friendly options.",
+    products: ["roll-towel", "baby-towel-embroidery", "bodysuit-rose-white"],
+    takeaways: ["Towels are the safest gift because they do not depend on a size.", "If you choose clothes, take the larger size.", "A towel and a white vest make a simple, complete gift.", "Order early, or use same-day delivery in Lahore."],
+    body: [
+      P("A good baby gift is useful, soft and easy to get right. Clothes in the wrong size can sit unused, and toys often pile up. The gifts below work for baby showers, hospital visits and welcome-home visits, because new parents use them every day."),
+      H("1. A baby towel"),
+      P("Towels do not depend on size, so you cannot get them wrong. An embroidered baby towel looks special as soon as it is unwrapped, and a jacquard towel suits families who prefer a woven, quiet design. Both are soft cotton terry."),
+      H("2. A roll towel, for a smaller budget"),
+      P("The roll towel arrives neatly rolled, so it looks tidy without extra wrapping. It is our most affordable towel and a handy extra for the changing area."),
+      H("3. A white vest or two"),
+      P("Plain white vests go under every outfit, and a new baby can use several in a day. Choose the larger size so that the gift can be worn for longer."),
+      H("4. A snap romper"),
+      P("A romper with snap buttons makes changes quick, which parents appreciate at night. Choose a larger size than you think you need."),
+      H("5. A combination gift"),
+      UL(["Embroidered baby towel + white vest", "Jacquard baby towel + coloured romper", "Roll towel + a pair of white vests"]),
+      H("Tips for choosing"),
+      UL(["Not sure about the baby's size? Choose towels, or take the larger size.", "Ask the parents if they already have something specific in mind.", "Order early. In Lahore, paid and confirmed orders are delivered the same day.", "If the gift is going to another address, send us the receiver's details and we will confirm with you."]),
+      P("For more ideas, see our guides to baby shower gifts in Lahore and newborn gifts for a hospital visit.")
+    ],
+    faq: [["What is the safest baby gift if I do not know the size?", "A towel. Towels come in one size, so there is no risk of a wrong fit."], ["Can you deliver the gift to another address?", "Yes. Send the receiver's name, phone number and address on WhatsApp and we will confirm with you before you pay."], ["Do you offer same-day delivery for gifts?", "Yes, in Lahore, for orders paid and confirmed before our daily cut-off time."], ["How much should I spend?", "That depends on you. A roll towel is our most affordable gift, and combinations such as a towel with a vest add a little more."]]
+  },
+  {
+    slug: "summer-baby-clothing-tips-pakistan", icon: "bi-sun", cat: "Newborn care",
+    title: "Dressing a Baby in Hot Weather", desc: "How to dress a baby in hot weather in Pakistan: light cotton vests, thin layers and simple habits that keep your little one comfortable.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour", "bodysuit-rose-white"],
+    takeaways: ["Choose breathable cotton and thin layers.", "A plain vest is often enough indoors.", "Check your baby's neck or chest to see if they feel too hot or cold.", "Keep towels and clothes clean, dry and ready for frequent changes."],
+    body: [
+      P("Summers in Pakistan can be long and very hot, and dressing a baby for the heat is one of the first things new parents ask about. The advice below is general. Every baby is different, so ask your doctor if you have concerns."),
+      H("Choose breathable fabric"),
+      P("Cotton lets air move and does not trap heat like many synthetic fabrics. Combed cotton vests are smooth and light, which makes them a good base layer in warm weather."),
+      H("Keep layers thin"),
+      P("Instead of one thick garment, use thin layers that you can add or remove. A plain vest is often enough indoors on a warm day. When you go out, a light romper over the vest completes the outfit."),
+      H("Check, do not guess"),
+      P("Feel your baby's neck or chest to see if they are too warm or too cool. Cold hands and feet are common in babies and are not a good guide on their own. If the baby feels sweaty or flushed, remove a layer."),
+      H("Plan for more changes"),
+      P("Babies sweat and spill, so you will change clothes more often in summer. Have enough vests in rotation so that there is always a clean, dry one. Dry towels are also useful for wiping sweat gently and after a bath."),
+      H("Sun and outings"),
+      P("Keep young babies out of direct sun, and plan outings for cooler parts of the day. For advice on sun protection, heat and your baby's age, speak with your doctor."),
+      H("Washing summer clothes"),
+      P("Wash sweaty clothes promptly, rinse well and dry fully before storing. Damp cotton stored in a closed drawer can smell musty. See our washing guide for a simple routine."),
+      H("A simple summer set"),
+      UL(["4 to 6 cotton vests", "2 to 3 light rompers", "2 soft towels", "A spare change of vest in the bag when you go out"])
+    ],
+    ref: HC,
+    faq: [["Is a vest enough for a baby in summer?", "Indoors on a warm day it often is. For outings, add a light layer such as a romper. Check your baby's neck or chest to see if they are comfortable."], ["Which fabric is best for hot weather?", "Breathable cotton is a common choice. Our vests are combed cotton."], ["How many outfits should I pack for outings?", "Pack at least one spare vest and one spare romper, since babies may need a change."], ["How do I know if my baby is too warm?", "Feel the neck or chest. If it feels hot or sweaty, remove a layer. Speak to your doctor if you are worried."]]
+  },
+  {
+    slug: "newborn-hospital-bag-checklist-pakistan", icon: "bi-bag-heart", cat: "Newborn care",
+    title: "Newborn Hospital Bag Checklist (Pakistan)", desc: "A practical hospital bag checklist for your baby: how many vests, rompers and towels to pack, which sizes to take and what to prepare early.",
+    products: ["baby-vest-colour", "bodysuit-rose-white", "baby-towel-embroidery"],
+    takeaways: ["Pack 4 to 6 vests, 3 to 4 rompers and 2 towels as a starting point.", "Take a mix of sizes, not only the smallest.", "Wash everything once before packing.", "Ask your hospital what it supplies, since rules differ."],
+    body: [
+      P("Packing the hospital bag is one of those jobs that feels early until suddenly it is not. A short, clear list helps. This one covers the baby's side of the bag: clothes, towels and a few small extras."),
+      H("When to pack"),
+      P("Many parents prepare the bag a few weeks before the due date and keep it near the door. Ask your doctor or hospital what they supply and what you need to bring. Rules differ from one hospital to another, so check before you buy."),
+      H("Baby clothes to pack"),
+      UL(["Vests: 4 to 6 soft cotton vests. Plain white vests are easy to wash and easy to layer.", "Rompers: 3 to 4 cotton rompers with snap buttons. Snaps make night changes quicker than pulling anything over the head.", "A going-home outfit: one comfortable romper in a size you are sure fits.", "A light cap and socks if the weather needs them.", "A few spare outfits in case of leaks. Newborns can need several changes in a day."]),
+      H("Towels"),
+      P("Pack two soft cotton towels for the baby, one to use and one spare. A gentle terry towel dries quickly and feels kind on delicate skin. Keep the towels separate from your own so they stay clean and dry."),
+      H("Which size should you take?"),
+      P("Newborn sizes are short-lived because babies grow quickly. If you are unsure, pack a mix of sizes instead of only the smallest. A vest that is slightly roomy is easy to wear, while one that is too tight is hard to put on. Our size guide lists the sizes available for each product, and you can message your baby's expected weight on WhatsApp for help."),
+      H("Wash everything first"),
+      P("Wash all new baby clothes and towels before the birth, using a gentle detergent and no bleach. Wash them separately from adult laundry the first time. Dry them fully and store them in a clean bag."),
+      H("A simple packing list"),
+      UL(["4 to 6 vests", "3 to 4 rompers", "1 going-home outfit", "2 baby towels", "Light cap and socks", "A few small cloths or wipes", "A spare bag for dirty clothes"]),
+      H("Ordering from Lahore and other cities"),
+      P("If you would like to order before the birth, you can place an order on WhatsApp and pay in advance. Lahore orders are delivered the same day once payment is confirmed, and other cities take 2 to 5 working days, so order a little early. Exchanges are available within 7 days for unused items with tags."),
+      P("Every family and every hospital is different. Treat this as a starting point and follow the advice of your own doctor or midwife.")
+    ],
+    faq: [["How many vests should I pack for the hospital?", "Four to six is a common starting point. Ask your hospital what they supply."], ["Which size should I pack?", "A mix of sizes. If you are between two, take the larger one."], ["When should I order?", "A few weeks before the due date. Lahore orders are delivered the same day after payment, so a missing item is easy to fix."], ["Do you sell caps and socks?", "No. We sell vests, rompers and towels. You can choose caps and socks separately."]]
+  },
+  {
+    slug: "how-many-clothes-does-a-newborn-need", icon: "bi-basket", cat: "Newborn care",
+    title: "How Many Clothes Does a Newborn Need?", desc: "A practical guide to how many vests, rompers and towels a newborn needs in the first month, and how to avoid buying too much.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour", "bodysuit-rose-white"],
+    takeaways: ["Four to six vests and three to four rompers is a common starting point.", "Plan around your washing routine, not around the number of outfits you love.", "Babies grow fast, so avoid buying too many of the smallest size.", "Add more only after the first weeks, when you know your routine."],
+    body: [
+      P("When you are expecting, shopping for baby clothes is exciting, and it is easy to buy far more than you need. Babies grow quickly, and many outfits are worn only a few times. A smaller, well-chosen wardrobe is cheaper and easier to manage."),
+      H("Start from your washing routine"),
+      P("The best number depends on how often you wash. If you wash baby clothes every day or two, you need fewer items. If you wash twice a week, you need more. Newborns often need a change more than once a day because of spills and nappy leaks, so think about at least two to three changes a day."),
+      H("A starting list for the first weeks"),
+      UL(["Vests: 4 to 6", "Rompers: 3 to 4", "Towels: 2", "A going-home outfit: 1", "A few spare outfits for leaks"]),
+      P("This is a starting point, not a rule. Adjust it to your climate, your home and your washing routine."),
+      H("Vests do most of the work"),
+      P("A cotton vest is the layer a baby wears most, because it goes under almost everything. Plain white vests are easy to match and easy to wash together. Choose the larger size if you are between sizes."),
+      H("Rompers for the day and night"),
+      P("A romper with snap buttons is a complete outfit and makes changes quick. Having three or four lets you rotate through the day and night without doing laundry every evening."),
+      H("Do not overbuy the smallest size"),
+      P("Some babies outgrow the smallest size quickly, so a drawer full of it can go unused. Take a mix of sizes, and add the next size when you see your baby growing."),
+      H("Towels"),
+      P("Two baby towels let you rotate one for use and one for drying out. A roll towel or bath towel is a useful extra."),
+      H("When to buy more"),
+      P("After a couple of weeks you will know which items you reach for and which you do not. That is the best time to add more, and in Lahore you can get an order the same day after payment."),
+      P("For a packing list for the hospital, see our newborn hospital bag checklist.")
+    ],
+    faq: [["How many vests does a newborn need?", "Four to six is a common starting point."], ["How many rompers does a newborn need?", "Three to four, with snap buttons for easy changes."], ["Should I buy all one size?", "A mix of sizes is safer. Babies grow quickly and may outgrow the smallest size sooner than expected."], ["How many towels do I need?", "Two baby towels, so that one is always dry and ready."]]
+  },
+  {
+    slug: "best-fabric-for-newborn-baby-skin", icon: "bi-heart", cat: "Buying guides",
+    title: "Best Fabric for Newborn Baby Skin", desc: "Why cotton is a popular choice for newborn clothes and towels, and the difference between combed cotton, interlock and terry.",
+    products: ["baby-vest-colour", "bodysuit-rose-white", "baby-towel-jacquard"],
+    takeaways: ["Cotton is breathable and soft, which is why it is popular for babies.", "Combed cotton is smooth, interlock is fine-knit and terry is looped and absorbent.", "Check the feel, the seams and the neckline.", "If your baby has skin concerns, ask your doctor."],
+    body: [
+      P("A newborn's skin is delicate, and what touches it all day matters. Cotton is the fabric most parents reach for. This guide explains why, and what the three fabric names on our product pages mean."),
+      H("Why cotton?"),
+      P("Cotton is a natural fibre that is breathable and soft, and it handles frequent washing well. These are useful qualities for baby clothes, which are washed often. Cotton absorbs moisture, which helps when a baby sweats."),
+      H("Combed cotton"),
+      P("In combed cotton, an extra step removes the shorter fibres, so the yarn is smoother and finer. The fabric feels soft and stays neat after washing. Our baby vests are made of combed cotton."),
+      H("Interlock cotton"),
+      P("Interlock is a fine-knit cotton fabric, with a smooth surface on both sides. It feels comfortable against the skin and keeps its shape, which makes it a good choice for rompers. Our Bodysuit Rose White uses interlock cotton."),
+      H("Terry cotton"),
+      P("Terry has small loops on the surface. The loops hold water, so terry is the standard fabric for towels. Our bath towels, baby towels and roll towel are cotton terry."),
+      H("What else to check"),
+      UL(["Feel the fabric against your cheek or wrist. It should feel soft, not scratchy.", "Check the seams and the neckline for stiff or rough edges.", "Look at the stitching. Neat, flat stitching is more comfortable.", "Choose snap buttons or a soft neckline that does not pull."]),
+      H("Wash before the first use"),
+      P("Wash all new items once before use, with a gentle detergent and no bleach. Dry them fully. This is a good habit for any new baby clothing."),
+      H("If your baby has skin concerns"),
+      P("If your baby has dry, irritated or sensitive skin, speak with your doctor about what to wear and how to wash. Fabric alone cannot solve every skin concern, and individual babies react differently.")
+    ],
+    ref: HC,
+    faq: [["Is cotton best for newborns?", "Cotton is a popular choice because it is soft, breathable and easy to wash. Your doctor can advise if your baby has skin concerns."], ["What is interlock cotton?", "A fine-knit cotton fabric with a smooth surface. It is comfortable and keeps its shape."], ["What is combed cotton?", "Cotton with the shorter fibres removed, so the yarn is smoother and finer."], ["Do I need to wash new clothes?", "Yes. Wash new baby items once before the first use."]]
+  }
+];

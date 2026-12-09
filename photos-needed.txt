@@ -1,0 +1,249 @@
+PHOTOS NEEDED (put in assets/photos/, then run node build.js)
+
+5 Pcs Gift Pack MBG  [done: 9]
+   gift-pack-5pc-mbg-1.jpg  (main, whole product)
+   gift-pack-5pc-mbg-2.jpg  (close-up of fabric/design)
+   gift-pack-5pc-mbg-3.jpg  (folded or another angle)
+
+Super Soft Chic Cream  [done: 2]
+   super-soft-chic-1.jpg  (main, whole product)
+   super-soft-chic-2.jpg  (close-up of fabric/design)
+   super-soft-chic-3.jpg  (folded or another angle)
+
+Super Soft Shawl Karhai Sheep  [done: 2]
+   super-soft-shawl-karhai-1.jpg  (main, whole product)
+   super-soft-shawl-karhai-2.jpg  (close-up of fabric/design)
+   super-soft-shawl-karhai-3.jpg  (folded or another angle)
+
+3 Pcs Plain Karhai Jhabla Cream  [done: 2]
+   jhabla-3pcs-plain-karhai-1.jpg  (main, whole product)
+   jhabla-3pcs-plain-karhai-2.jpg  (close-up of fabric/design)
+   jhabla-3pcs-plain-karhai-3.jpg  (folded or another angle)
+
+Baby Suit Yellow Striped 5 Pcs  [done: 2]
+   baby-suit-yellow-striped-1.jpg  (main, whole product)
+   baby-suit-yellow-striped-2.jpg  (close-up of fabric/design)
+   baby-suit-yellow-striped-3.jpg  (folded or another angle)
+
+Baby Suit Blue Striped 5 Pcs  [done: 2]
+   baby-suit-blue-striped-1.jpg  (main, whole product)
+   baby-suit-blue-striped-2.jpg  (close-up of fabric/design)
+   baby-suit-blue-striped-3.jpg  (folded or another angle)
+
+Baby Suit Mint Prince 5 Pcs  [done: 3]
+   baby-suit-mint-prince-1.jpg  (main, whole product)
+   baby-suit-mint-prince-2.jpg  (close-up of fabric/design)
+   baby-suit-mint-prince-3.jpg  (folded or another angle)
+
+Baby Suit Beige Prince 5 Pcs  [done: 3]
+   baby-suit-beige-prince-1.jpg  (main, whole product)
+   baby-suit-beige-prince-2.jpg  (close-up of fabric/design)
+   baby-suit-beige-prince-3.jpg  (folded or another angle)
+
+Super Soft Chic Peach  [done: 2]
+   super-soft-chic-peach-1.jpg  (main, whole product)
+   super-soft-chic-peach-2.jpg  (close-up of fabric/design)
+   super-soft-chic-peach-3.jpg  (folded or another angle)
+
+3 Pcs Plain Karhai Jhabla Mint  [done: 2]
+   jhabla-3pcs-plain-karhai-mint-1.jpg  (main, whole product)
+   jhabla-3pcs-plain-karhai-mint-2.jpg  (close-up of fabric/design)
+   jhabla-3pcs-plain-karhai-mint-3.jpg  (folded or another angle)
+
+3 Pcs Plain Karhai Jhabla Pink  [done: 2]
+   jhabla-3pcs-plain-karhai-pink-1.jpg  (main, whole product)
+   jhabla-3pcs-plain-karhai-pink-2.jpg  (close-up of fabric/design)
+   jhabla-3pcs-plain-karhai-pink-3.jpg  (folded or another angle)
+
+Super Soft Shawl Karhai Pink Bear  [done: 2]
+   super-soft-shawl-karhai-pink-bear-1.jpg  (main, whole product)
+   super-soft-shawl-karhai-pink-bear-2.jpg  (close-up of fabric/design)
+   super-soft-shawl-karhai-pink-bear-3.jpg  (folded or another angle)
+
+Super Soft Shawl Karhai Beige Bear  [done: 2]
+   super-soft-shawl-karhai-beige-bear-1.jpg  (main, whole product)
+   super-soft-shawl-karhai-beige-bear-2.jpg  (close-up of fabric/design)
+   super-soft-shawl-karhai-beige-bear-3.jpg  (folded or another angle)
+
+Super Soft Shawl Karhai Navy Rabbit  [done: 2]
+   super-soft-shawl-karhai-navy-rabbit-1.jpg  (main, whole product)
+   super-soft-shawl-karhai-navy-rabbit-2.jpg  (close-up of fabric/design)
+   super-soft-shawl-karhai-navy-rabbit-3.jpg  (folded or another angle)
+
+Super Soft Shawl Karhai Cars  [done: 2]
+   super-soft-shawl-karhai-cars-1.jpg  (main, whole product)
+   super-soft-shawl-karhai-cars-2.jpg  (close-up of fabric/design)
+   super-soft-shawl-karhai-cars-3.jpg  (folded or another angle)
+
+Baby Vest Colour XL + XXL  [done: 9]
+   baby-vest-colour-xl-xxl-1.jpg  (main, whole product)
+   baby-vest-colour-xl-xxl-2.jpg  (close-up of fabric/design)
+   baby-vest-colour-xl-xxl-3.jpg  (folded or another angle)
+
+Body Vest Pack Rose XL  [done: 14]
+   pack-body-vest-rose-xl-green-1.jpg  (main, whole product)
+   pack-body-vest-rose-xl-green-2.jpg  (close-up of fabric/design)
+   pack-body-vest-rose-xl-green-3.jpg  (folded or another angle)
+
+Body Vest Pack Rose  [done: 2]
+   pack-body-vest-rose-orange-1.jpg  (main, whole product)
+   pack-body-vest-rose-orange-2.jpg  (close-up of fabric/design)
+   pack-body-vest-rose-orange-3.jpg  (folded or another angle)
+
+Baby Suit 3 Pcs Colour  [done: 6]
+   baby-vest-colour-1.jpg  (main, whole product)
+   baby-vest-colour-2.jpg  (close-up of fabric/design)
+   baby-vest-colour-3.jpg  (folded or another angle)
+
+Baby Suit 3 Pcs Colour Mint  [done: 3]
+   baby-vest-colour-mint-1.jpg  (main, whole product)
+   baby-vest-colour-mint-2.jpg  (close-up of fabric/design)
+   baby-vest-colour-mint-3.jpg  (folded or another angle)
+
+Baby Suit 3 Pcs Colour Peach  [done: 3]
+   baby-vest-colour-peach-1.jpg  (main, whole product)
+   baby-vest-colour-peach-2.jpg  (close-up of fabric/design)
+   baby-vest-colour-peach-3.jpg  (folded or another angle)
+
+Baby Suit 3 Pcs Colour Grey  [done: 3]
+   baby-vest-colour-grey-1.jpg  (main, whole product)
+   baby-vest-colour-grey-2.jpg  (close-up of fabric/design)
+   baby-vest-colour-grey-3.jpg  (folded or another angle)
+
+Bodysuit Rose White  [done: 2]
+   bodysuit-rose-white-1.jpg  (main, whole product)
+   bodysuit-rose-white-2.jpg  (close-up of fabric/design)
+   bodysuit-rose-white-3.jpg  (folded or another angle)
+
+Baby Towel Embroidery  [done: 9]
+   baby-towel-embroidery-1.jpg  (main, whole product)
+   baby-towel-embroidery-2.jpg  (close-up of fabric/design)
+   baby-towel-embroidery-3.jpg  (folded or another angle)
+
+Baby Towel Jacquard (Jay Card)  [done: 2]
+   baby-towel-jacquard-1.jpg  (main, whole product)
+   baby-towel-jacquard-2.jpg  (close-up of fabric/design)
+   baby-towel-jacquard-3.jpg  (folded or another angle)
+
+Baby Towel Embroidery Green  [done: 2]
+   baby-towel-embroidery-green-1.jpg  (main, whole product)
+   baby-towel-embroidery-green-2.jpg  (close-up of fabric/design)
+   baby-towel-embroidery-green-3.jpg  (folded or another angle)
+
+Baby Towel Embroidery Orange  [done: 2]
+   baby-towel-embroidery-orange-1.jpg  (main, whole product)
+   baby-towel-embroidery-orange-2.jpg  (close-up of fabric/design)
+   baby-towel-embroidery-orange-3.jpg  (folded or another angle)
+
+Baby Towel Embroidery Brown  [done: 2]
+   baby-towel-embroidery-brown-1.jpg  (main, whole product)
+   baby-towel-embroidery-brown-2.jpg  (close-up of fabric/design)
+   baby-towel-embroidery-brown-3.jpg  (folded or another angle)
+
+Baby Towel Embroidery Blue  [done: 2]
+   baby-towel-embroidery-blue-1.jpg  (main, whole product)
+   baby-towel-embroidery-blue-2.jpg  (close-up of fabric/design)
+   baby-towel-embroidery-blue-3.jpg  (folded or another angle)
+
+Baby Towel Embroidery Multi Stripe  [done: 2]
+   baby-towel-embroidery-multi-stripe-1.jpg  (main, whole product)
+   baby-towel-embroidery-multi-stripe-2.jpg  (close-up of fabric/design)
+   baby-towel-embroidery-multi-stripe-3.jpg  (folded or another angle)
+
+Baby Towel Karhai Blue  [done: 2]
+   baby-towel-karhai-1.jpg  (main, whole product)
+   baby-towel-karhai-2.jpg  (close-up of fabric/design)
+   baby-towel-karhai-3.jpg  (folded or another angle)
+
+Baby Towel Karhai Brown  [done: 2]
+   baby-towel-karhai-brown-1.jpg  (main, whole product)
+   baby-towel-karhai-brown-2.jpg  (close-up of fabric/design)
+   baby-towel-karhai-brown-3.jpg  (folded or another angle)
+
+Baby Towel Karhai Sky Blue  [done: 1]
+   baby-towel-karhai-sky-blue-1.jpg  (main, whole product)
+   baby-towel-karhai-sky-blue-2.jpg  (close-up of fabric/design)
+   baby-towel-karhai-sky-blue-3.jpg  (folded or another angle)
+
+Baby Towel Karhai Rose  [done: 1]
+   baby-towel-karhai-rose-1.jpg  (main, whole product)
+   baby-towel-karhai-rose-2.jpg  (close-up of fabric/design)
+   baby-towel-karhai-rose-3.jpg  (folded or another angle)
+
+Roll Towel  [done: 6]
+   roll-towel-1.jpg  (main, whole product)
+   roll-towel-2.jpg  (close-up of fabric/design)
+   roll-towel-3.jpg  (folded or another angle)
+
+Romal Honey  [done: 3]
+   romal-honey-1.jpg  (main, whole product)
+   romal-honey-2.jpg  (close-up of fabric/design)
+   romal-honey-3.jpg  (folded or another angle)
+
+Romal Rose  [done: 2]
+   romal-rose-1.jpg  (main, whole product)
+   romal-rose-2.jpg  (close-up of fabric/design)
+   romal-rose-3.jpg  (folded or another angle)
+
+Romal MBG  [done: 2]
+   romal-mbg-1.jpg  (main, whole product)
+   romal-mbg-2.jpg  (close-up of fabric/design)
+   romal-mbg-3.jpg  (folded or another angle)
+
+Bath Towel Pata Brown  [done: 2]
+   bath-towel-pata-1.jpg  (main, whole product)
+   bath-towel-pata-2.jpg  (close-up of fabric/design)
+   bath-towel-pata-3.jpg  (folded or another angle)
+
+Bath Towel Multi Light Orange  [done: 2]
+   bath-towel-multi-light-1.jpg  (main, whole product)
+   bath-towel-multi-light-2.jpg  (close-up of fabric/design)
+   bath-towel-multi-light-3.jpg  (folded or another angle)
+
+Bath Towel Multi Dark Beige  [done: 2]
+   bath-towel-multi-dark-1.jpg  (main, whole product)
+   bath-towel-multi-dark-2.jpg  (close-up of fabric/design)
+   bath-towel-multi-dark-3.jpg  (folded or another angle)
+
+Bath Towel Pata Pink  [done: 2]
+   bath-towel-pata-pink-1.jpg  (main, whole product)
+   bath-towel-pata-pink-2.jpg  (close-up of fabric/design)
+   bath-towel-pata-pink-3.jpg  (folded or another angle)
+
+Bath Towel Pata Purple  [done: 2]
+   bath-towel-pata-purple-1.jpg  (main, whole product)
+   bath-towel-pata-purple-2.jpg  (close-up of fabric/design)
+   bath-towel-pata-purple-3.jpg  (folded or another angle)
+
+Bath Towel Pata Orange  [done: 2]
+   bath-towel-pata-orange-1.jpg  (main, whole product)
+   bath-towel-pata-orange-2.jpg  (close-up of fabric/design)
+   bath-towel-pata-orange-3.jpg  (folded or another angle)
+
+Bath Towel Pata Green  [done: 2]
+   bath-towel-pata-green-1.jpg  (main, whole product)
+   bath-towel-pata-green-2.jpg  (close-up of fabric/design)
+   bath-towel-pata-green-3.jpg  (folded or another angle)
+
+Bath Towel Multi Light Green  [done: 2]
+   bath-towel-multi-light-green-1.jpg  (main, whole product)
+   bath-towel-multi-light-green-2.jpg  (close-up of fabric/design)
+   bath-towel-multi-light-green-3.jpg  (folded or another angle)
+
+Bath Towel Multi Light Purple  [done: 2]
+   bath-towel-multi-light-purple-1.jpg  (main, whole product)
+   bath-towel-multi-light-purple-2.jpg  (close-up of fabric/design)
+   bath-towel-multi-light-purple-3.jpg  (folded or another angle)
+
+Bath Towel Multi Dark Blue  [done: 2]
+   bath-towel-multi-dark-blue-1.jpg  (main, whole product)
+   bath-towel-multi-dark-blue-2.jpg  (close-up of fabric/design)
+   bath-towel-multi-dark-blue-3.jpg  (folded or another angle)
+
+Bath Towel Multi Dark Pink  [done: 2]
+   bath-towel-multi-dark-pink-1.jpg  (main, whole product)
+   bath-towel-multi-dark-pink-2.jpg  (close-up of fabric/design)
+   bath-towel-multi-dark-pink-3.jpg  (folded or another angle)
+
+Banners (wide, about 1600 x 650): banner-1.jpg, banner-2.jpg, banner-3.jpg
+Optional featured photo: feature-1.jpg

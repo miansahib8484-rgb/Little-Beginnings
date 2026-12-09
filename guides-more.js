@@ -1,0 +1,343 @@
+// Extra guides and hospital-bag pages from the 169-page plan, plus keyword-matched headings for the earlier guides.
+// Blocks: P(text) H(heading) UL([items]). `path` = the page URL from the plan. `ur` = short Roman Urdu answer shown at the top.
+// Rules: no medical claims, no invented experience, no product specs we do not know.
+const P = (t) => ["p", t], H = (t) => ["h", t], UL = (a) => ["ul", a];
+const HC = ["HealthyChildren.org, from the American Academy of Pediatrics", "https://www.healthychildren.org/"];
+
+// Headings and Roman Urdu summaries for the guides that already existed (keyed by slug)
+const META = {
+  "how-to-choose-a-baby-towel": { h1: "Baby Towel Kaisa Lena Chahiye? A Simple Buying Guide", ur: "Baby towel mein sab se pehle nazuk, soft cotton terry dekhein. Towel itna bara ho ke bache ko poori tarah lapet sake. Kam az kam 2 towels rakhein, taake ek hamesha sukha ho. Naya towel pehli dafa alag dho kar istemal karein." },
+  "how-to-wash-baby-towels-and-clothes": { h1: "Baby Towel Kaise Wash Karein: Easy Washing Guide", ur: "Naye towel aur kapre pehli dafa alag dho len. Halka detergent istemal karein, bleach nahi. Dark aur multi-colour cheezein shuru mein alag dhoyein, aur poori tarah sukha kar fold karein." },
+  "baby-vest-size-and-fabric-guide": { h1: "Baby Vest Size Guide: Fit and Fabric", ur: "Agar bacha do sizes ke darmiyan ho to bara size lein, kyun ke bache jaldi barhte hain aur cotton dhone ke baad thoda sikar sakta hai. Combed cotton vest naram aur hawa-dar hota hai." },
+  "newborn-bath-time-essentials": { h1: "Baby Bath Time Essentials: A Simple Checklist", ur: "Nehlane se pehle sab kuch tayyar rakhein: garam kamra, naram towel, saaf vest aur romper. Bache ko kabhi akela na chorein aur nehlane ke foran baad sukhay towel mein lapet len." },
+  "baby-gift-ideas-towels-and-clothing": { h1: "Baby Shower Gift Pakistan: Towels and Clothing Ideas", ur: "Towel sab se mehfooz gift hai kyun ke us ka size ka masla nahi hota. Kapre dein to bara size lein. Towel ke saath safed vest ek simple aur mukammal gift ban jata hai." },
+  "summer-baby-clothing-tips-pakistan": { h1: "Newborn Summer Clothes Pakistan: Dressing a Baby in Hot Weather", ur: "Garmi mein cotton ke halke vests aur patli layers behtar hain. Bache ki gardan ya seene ko chhoo kar dekhein ke bahut garam to nahi. Kapre baar baar badalne par taiyar rahein." },
+  "newborn-hospital-bag-checklist-pakistan": { h1: "Newborn Hospital Bag Checklist Pakistan", ur: "Shuruaat ke liye 4 se 6 vests, 3 se 4 rompers aur 2 towels kafi hote hain. Hospital se pooch lein ke wahan se kya milta hai. Sab kuch pehle dho kar rakh lein." },
+  "how-many-clothes-does-a-newborn-need": { h1: "Newborn Ko Kitne Kapre Chahiye? A Practical List", ur: "Aam tor par 4 se 6 vests aur 3 se 4 rompers se shuruaat karein. Bahut zyada chhote size na lein, bacha jaldi bara ho jata hai. Do hafte baad dekh kar mazeed lein." },
+  "best-fabric-for-newborn-baby-skin": { h1: "Baby Clothes Fabric Guide: Cotton, Combed Cotton, Interlock and Terry", ur: "Cotton naram aur hawa-dar hone ki wajah se bachon ke liye mashhoor hai. Towel ke liye terry, vest ke liye combed cotton aur romper ke liye interlock cotton istemal hoti hai. Bache ki jild ka masla ho to doctor se poochhein." }
+};
+
+const EXTRA = [
+  {
+    slug: "normal-delivery-baby-bag-checklist", path: "/hospital-bag/normal-delivery-baby-bag-checklist/", icon: "bi-bag-heart", cat: "Hospital bag",
+    title: "Normal Delivery Hospital Bag: Baby Items", h1: "Normal Delivery Hospital Bag: Baby Items Checklist",
+    desc: "A checklist of baby items to pack for a normal delivery: vests, rompers, towels and the going-home outfit, with simple packing tips.",
+    ur: "Normal delivery ke liye bache ka saman halka rakhein: 4 se 6 vests, 3 se 4 rompers, 2 towels aur ghar wapsi ka ek outfit. Hospital se pooch lein ke wahan se kya milta hai.",
+    products: ["baby-vest-colour", "bodysuit-rose-white", "baby-towel-embroidery"],
+    takeaways: ["Pack light: a few vests, rompers and two towels cover most needs.", "Keep the baby items together in one bag that is easy to reach.", "Choose a going-home outfit you are sure will fit.", "Ask your hospital what it provides before you buy."],
+    body: [
+      P("This page covers only the baby's items. For your own bag and for medical advice, follow your doctor or midwife. If you want the full list with sizes and quantities, see our main newborn hospital bag checklist."),
+      H("Keep the baby bag separate"),
+      P("A separate bag for the baby saves time. When the baby arrives, whoever is helping can find vests, rompers and towels without searching through your things. Label the bag if several family members will be involved."),
+      H("What to pack"),
+      UL(["4 to 6 cotton vests. Plain white vests are easy to layer.", "3 to 4 rompers with snap buttons for quick changes.", "2 soft cotton towels, one in use and one spare.", "1 going-home outfit, in a size you are confident about.", "A spare bag for dirty clothes."]),
+      H("Plan around the hospital's rules"),
+      P("Some hospitals provide a few basic items, and some ask families to bring everything. Rules also differ on what visitors may bring in. Ask the hospital in advance, so you only buy what you need."),
+      H("Choose easy-to-wear clothes"),
+      P("In the first days, you will change clothes often and sometimes at night. Snap rompers and soft-neck vests are quick to put on, which helps when everyone is tired. Pick one size larger than the smallest if you are unsure."),
+      H("Wash first, pack clean"),
+      P("Wash new clothes and towels once before the birth with a gentle detergent and no bleach. Dry them completely and keep them in a clean bag."),
+      H("Order early, or fill gaps quickly"),
+      P("Place an order on WhatsApp a few weeks before the due date and pay in advance. If something is missing later, Lahore orders are delivered the same day once payment is confirmed. See the same-day delivery page for details.")
+    ],
+    faq: [["How many vests do I need for a normal delivery?", "Four to six is a common starting point. Check with your hospital about what it provides."], ["Should I pack a going-home outfit?", "Yes. Choose a comfortable romper in a size you are sure about."], ["Do I need a separate bag for the baby?", "It is not required, but it makes things easier for the person helping you."], ["Can I order after the baby is born?", "Yes. Lahore orders are delivered the same day after payment, and other cities take 2 to 5 working days."]]
+  },
+  {
+    slug: "c-section-baby-bag-checklist", path: "/hospital-bag/c-section-baby-bag-checklist/", icon: "bi-bag-plus", cat: "Hospital bag",
+    title: "C-Section Hospital Bag: Baby Items", h1: "C-Section Hospital Bag: Baby Items Checklist",
+    desc: "Baby items to pack for a C-section hospital stay: easy-to-wear vests and snap rompers, towels and tips for the person who will be helping.",
+    ur: "C-section ke liye bache ke kapre aise lein jo jaldi pehnaye ja saken: snap wale rompers aur naram vests. Kyun ke aap ko aaram karna hota hai, bache ka bag aisa rakhein ke koi aur aasani se istemal kar sake.",
+    products: ["bodysuit-rose-white", "baby-vest-colour", "roll-towel"],
+    takeaways: ["Choose clothes that someone else can put on quickly.", "Pack the baby's items so a helper can find them without asking you.", "Ask your hospital how long the stay may be, and pack a few extra changes.", "This page covers the baby's items only. Follow your doctor for your own care."],
+    body: [
+      P("After a C-section, you will usually need to rest, and a family member or helper may handle many of the baby's changes. This page covers the baby's items only. For your own needs and recovery, follow your doctor's advice."),
+      H("Make the baby bag easy for a helper"),
+      P("Pack the baby's vests, rompers, towels and a spare bag for dirty clothes together in one place. Put the items you will need first, such as a vest, a romper and a towel, on top. Then anyone can help without searching."),
+      H("Choose clothes that are quick to put on"),
+      UL(["Rompers with snap buttons open fully, so the baby does not need to be pulled into a tight neckline.", "Soft-neck cotton vests are easy to slip on.", "Avoid anything with small buttons or ties that take time to fasten."]),
+      H("How many items?"),
+      P("A common starting point is 4 to 6 vests, 3 to 4 rompers and 2 towels. Ask your doctor or hospital how long the stay may be. If it could be longer, pack a few extra changes, since newborns often need several changes a day."),
+      H("Towels and washing"),
+      P("Pack two soft towels, one to use and one spare, and a bag for used items. Wash everything once before packing, using a gentle detergent without bleach."),
+      H("Sizes"),
+      P("Take a mix of sizes if you are unsure, and choose the larger size when your baby could be between two. Our size guide lists the sizes available."),
+      H("Ordering"),
+      P("You can order on WhatsApp in advance and pay beforehand. A family member can also place the order for you. Lahore orders are delivered the same day once payment is confirmed.")
+    ],
+    faq: [["Which clothes are easiest for a helper to put on?", "Snap rompers and soft-neck vests are quick to put on."], ["How many items should I pack?", "Four to six vests, three to four rompers and two towels is a common starting point. Ask your hospital about the expected stay."], ["Can someone else order for me?", "Yes. Anyone can message us on WhatsApp, and we will confirm the details with them."], ["Is this medical advice?", "No. It covers only the baby's items. Please follow your doctor for your own care."]]
+  },
+  {
+    slug: "hospital-bag-towels-vests", path: "/hospital-bag/hospital-bag-towels-vests/", icon: "bi-droplet", cat: "Hospital bag",
+    title: "Hospital Bag Mein Baby Towel aur Vest", h1: "Hospital Bag Mein Baby Towel aur Vest: How Many to Pack",
+    desc: "How many baby towels and vests to pack in the hospital bag, which sizes to take and how to keep them clean and organised.",
+    ur: "Hospital bag mein 2 baby towels aur 4 se 6 vests rakhein. Towel soft cotton terry ka ho, aur vest ke liye bara size lena behtar hai agar bacha do sizes ke darmiyan ho.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour", "baby-towel-embroidery", "roll-towel"],
+    takeaways: ["Two baby towels: one in use, one spare.", "Four to six vests, mostly plain white.", "A roll towel is a useful extra and easy to pack.", "Wash everything once before packing."],
+    body: [
+      P("Towels and vests are the two items a newborn uses most, and they are easy to get wrong. Too few and you run short. Too many and they take space. Here is a simple way to decide."),
+      H("Towels: how many and which kind"),
+      P("Two baby towels are enough for most families: one to use and one to keep dry. Soft cotton terry is gentle on delicate skin and absorbs water well. An embroidered or jacquard baby towel looks nice, and a roll towel is a handy extra that takes little space."),
+      H("Vests: how many and which sizes"),
+      P("Four to six vests is a common starting point. Plain white vests go under every outfit. If your baby may be between sizes, choose the larger one, as cotton can shrink slightly and babies grow quickly."),
+      H("How to pack them"),
+      UL(["Fold towels and vests separately so you can find them quickly.", "Keep one set on top: one vest, one romper and one towel.", "Put dirty items in a separate bag.", "Do not pack damp items."]),
+      H("Washing before packing"),
+      P("Wash all new towels and vests once before use, with a gentle detergent and without bleach. Dry them fully and fold them into a clean bag."),
+      H("Where to buy"),
+      P("You can order our baby towels, roll towel and baby vests on WhatsApp and pay in advance. Lahore orders are delivered the same day once payment is confirmed.")
+    ],
+    faq: [["How many towels should I pack for the baby?", "Two soft baby towels, plus a roll towel if you like."], ["How many vests should I pack?", "Four to six is a common starting point."], ["Should I wash them first?", "Yes. Wash new items once before the first use."], ["Which vest size should I take?", "The larger size if your baby could be between sizes."]]
+  },
+  {
+    slug: "8th-month-newborn-shopping-list", path: "/hospital-bag/8th-month-newborn-shopping-list/", icon: "bi-calendar-check", cat: "Hospital bag",
+    title: "8th Month Newborn Shopping List", h1: "8th Month Newborn Shopping List: Clothes and Towels",
+    desc: "A simple 8th month newborn shopping list for clothes and towels: what to buy now, what to wait for and how to avoid overbuying.",
+    ur: "8wein mahine mein kapre aur towels ki simple list bana len: vests, rompers aur towels. Bahut zyada chhote size na len, aur kuch cheezein bache ke aane ke baad dekh kar khareedein.",
+    products: ["baby-vest-colour", "bodysuit-rose-white", "bath-towel-pata", "baby-towel-jacquard"],
+    takeaways: ["Buy the basics now: vests, rompers and towels.", "Leave extras for after the birth, when you know your routine.", "Take a mix of sizes.", "Wash everything before the due date."],
+    body: [
+      P("By the eighth month, many parents want the nursery and the hospital bag ready. A short list stops you from buying too much and helps you stay organised."),
+      H("Buy now"),
+      UL(["4 to 6 cotton vests", "3 to 4 rompers with snap buttons", "2 baby towels, plus 1 bath or roll towel", "1 going-home outfit", "A bag for the hospital"]),
+      H("Wait a little"),
+      P("Items that depend on your baby's size, the weather at the time and your own routine can wait. Many outfits are worn only a few times, and you will know better after the first weeks. In Lahore, orders can arrive the same day after payment, so you can fill gaps quickly."),
+      H("Sizes"),
+      P("Do not buy only the smallest size. Take a mix, and choose the larger size when you are unsure. Our size guide shows the sizes we offer."),
+      H("Washing and storing"),
+      P("Wash new clothes and towels with a gentle detergent without bleach. Dry them completely. Store them in a clean, dry place and keep the hospital items in a separate bag."),
+      H("A budget tip"),
+      P("Spend on the items used every day: vests, rompers and towels. Compare prices and quantities before you order, and add more later if you need them."),
+      H("Timeline"),
+      UL(["8th month: choose and order the basics.", "A few weeks before the due date: wash, dry and pack the hospital bag.", "After the birth: add items once you know what you use most."])
+    ],
+    faq: [["What should I buy in the 8th month?", "Vests, rompers and towels are a good start."], ["Should I buy all the same size?", "No. A mix of sizes is safer, since babies grow quickly."], ["When should I wash baby clothes?", "Before the due date, once, using a gentle detergent without bleach."], ["Can I order after the baby is born?", "Yes. Lahore orders are delivered the same day after payment."]]
+  },
+  {
+    slug: "baby-going-home-outfit", path: "/hospital-bag/baby-going-home-outfit/", icon: "bi-house-heart", cat: "Hospital bag",
+    title: "Baby Going Home Outfit", h1: "Baby Going Home Outfit: What to Choose",
+    desc: "How to choose a baby going-home outfit: comfortable fabric, easy snap closure, the right size and a simple layering plan.",
+    ur: "Ghar wapsi ke liye aaramdeh, naram cotton ka outfit lein jo aasani se pehnaya ja sake. Snap wala romper aur neeche safed vest achi jori hai. Size mein shak ho to bara size lein.",
+    products: ["bodysuit-rose-white", "baby-vest-colour"],
+    takeaways: ["Comfort and easy dressing matter more than decoration.", "A snap romper over a plain vest is a simple, complete outfit.", "Choose the larger size if you are unsure.", "Check the weather and add a thin layer if needed."],
+    body: [
+      P("The going-home outfit is the first photograph, the first car ride and the first time the baby is dressed for the outside world. It is tempting to buy something elaborate. In practice, comfort and speed matter more."),
+      H("Choose comfort first"),
+      P("Cotton is soft and breathable. A romper in interlock cotton, a fine-knit fabric, feels comfortable and keeps its shape after washing. Wear a plain cotton vest underneath for an extra soft layer."),
+      H("Make it easy to put on"),
+      P("A romper with snap buttons is fast to put on and to change. After a hospital stay, everyone is tired, and an outfit that takes a long time to fasten is no fun."),
+      H("Pick the right size"),
+      P("Choose a size you are sure about. If your baby could be between two sizes, take the larger one, because a snug outfit is harder to put on. Pack two options if you are unsure."),
+      H("Layers and weather"),
+      P("In hot weather, a vest and a light romper are often enough. In cooler weather, add a thin layer. Check your baby's neck or chest to see if they feel comfortable."),
+      H("Wash and keep ready"),
+      P("Wash the outfit once before the birth and keep it on top of the hospital bag, so it is the first thing you find."),
+      H("A simple option"),
+      P("Our baby romper in assorted colours with a plain white vest underneath is a simple, practical choice. You can order on WhatsApp and pay in advance, and in Lahore it arrives the same day after payment is confirmed.")
+    ],
+    faq: [["What should a baby wear to go home?", "A soft cotton romper over a vest is a simple, comfortable choice."], ["Which size should I choose?", "The larger size if you are unsure."], ["Should I pack more than one outfit?", "Yes, pack a second option in case of leaks or a different size."], ["Do I need extra layers?", "That depends on the weather. Check your baby's neck or chest to see if they feel comfortable."]]
+  },
+  {
+    slug: "newborn-ko-kitne-towel-chahiye", path: "/guides/newborn-ko-kitne-towel-chahiye/", icon: "bi-layers", cat: "Care guides",
+    title: "Newborn Ko Kitne Towel Chahiye?", h1: "Newborn Ko Kitne Towel Chahiye? A Simple Answer",
+    desc: "How many towels a newborn needs: a simple rule for baby towels, bath towels and roll towels, and how to rotate them.",
+    ur: "Zyada tar gharon ke liye 2 baby towels kafi hain: ek istemal ke liye aur ek sukha hua. Ek bath towel ya roll towel extra rakh len to kaam aasan ho jata hai.",
+    products: ["baby-towel-embroidery", "roll-towel", "bath-towel-pata"],
+    takeaways: ["Two baby towels is a practical minimum.", "A third towel, such as a roll towel, is a useful extra.", "Rotate towels so one is always dry.", "Wash new towels once before the first use."],
+    body: [
+      P("New parents often ask how many towels the baby really needs. The answer depends on how often you wash, how humid your home is and how quickly towels dry. But there is a simple rule that works for most homes."),
+      H("The two-towel rule"),
+      P("Keep two baby towels in rotation: one in use and one clean and dry. After bath time, hang the used towel to dry fully, and use the second towel next time. This avoids damp towels, which can start to smell."),
+      H("A third towel"),
+      P("A third towel is useful for drying hands and faces during the day, for spills and for the changing area. A roll towel is a good choice, since it is neat, easy to store and our most affordable towel. A bath towel is also useful if you want a larger one."),
+      H("Hospital bag"),
+      P("Two soft baby towels are enough for the hospital, plus one roll towel if you want a spare. See the hospital bag checklist for the full list."),
+      H("Factors that change the number"),
+      UL(["Weather: in humid weather, towels take longer to dry, so a third towel helps.", "Washing routine: if you wash every day, two is enough.", "Visitors: if relatives help with the baby, an extra towel is handy.", "Gifts: towels are popular gifts, so you may receive some."]),
+      H("Keeping towels soft"),
+      P("Wash towels with a gentle detergent without bleach, rinse well and shake them out before drying. Overloading the machine leaves detergent in the loops and makes the towel feel stiff."),
+      H("Which towel to choose"),
+      P("Our baby towels have embroidered or jacquard designs, and our bath towels come in pata, multi light and multi dark styles. All are cotton terry. Order on WhatsApp and pay in advance. Lahore orders are delivered the same day after payment.")
+    ],
+    faq: [["How many baby towels do I need?", "Two is a practical minimum, so that one is always dry."], ["Is a roll towel enough?", "A roll towel is a good extra, but most parents also like a baby towel for the bath."], ["How often should I wash baby towels?", "Many parents wash towels regularly and always dry them fully. Follow the care label."], ["Should I wash a new towel first?", "Yes. Wash it once on its own before the first use."]]
+  },
+  {
+    slug: "roll-towel-kya-hota-hai", path: "/guides/roll-towel-kya-hota-hai/", icon: "bi-layers-half", cat: "Buying guides",
+    title: "Roll Towel Kya Hota Hai?", h1: "Roll Towel Kya Hota Hai? Uses and Buying Tips",
+    desc: "What a roll towel is, how it differs from a bath towel, where it is useful for babies and what to check before buying one.",
+    ur: "Roll towel woh towel hai jo roll kar ke packed hota hai, is liye jagah kam leta hai aur gift ke tor par achha lagta hai. Ye hamari sab se sasti towel hai aur bache ke liye extra towel ke tor par bahut kaam aati hai.",
+    products: ["roll-towel", "baby-towel-embroidery"],
+    takeaways: ["A roll towel arrives neatly rolled, which saves space.", "Ours is soft cotton terry and our most affordable towel.", "Good as an extra towel, a travel towel or a simple gift.", "It is one size, so there is no sizing to worry about."],
+    body: [
+      P("When you search for baby towels, you may see the term roll towel. It sounds like a different type of towel, but it mostly describes how the towel is packed."),
+      H("What it is"),
+      P("A roll towel is a towel that is rolled up for storage and sale, instead of being folded flat. Ours is made of soft cotton terry, the same looped fabric used in our other towels. The rolled shape saves space in a drawer or bag and looks tidy as a gift."),
+      H("How it differs from a bath towel"),
+      UL(["Packaging: rolled instead of folded.", "Use: a handy extra for the changing area, hands and faces, or travel.", "Price: our most affordable towel, so it is easy to buy more than one."]),
+      P("For exact measurements, ask us on WhatsApp, since sizes differ across products."),
+      H("When a roll towel is useful"),
+      UL(["As an extra towel next to the baby towel.", "In the hospital bag, where space is limited.", "As a gift for a baby shower or a hospital visit.", "For travel, since it packs neatly."]),
+      H("What to check before you buy"),
+      P("Rub the towel against your cheek to feel the softness. Check that the loops look even and not thin. Make sure it is clean and dry in its packaging. Wash a new towel once on its own before use."),
+      H("Care"),
+      P("Wash with a gentle detergent without bleach, rinse well and dry completely. Shake the towel out to lift the loops."),
+      H("Ordering"),
+      P("Order the roll towel on WhatsApp and pay in advance. Lahore orders are delivered the same day once payment is confirmed. Colours are assorted and sent as available.")
+    ],
+    faq: [["Is a roll towel different from a normal towel?", "It is mainly a matter of packaging. A roll towel is rolled for storage and sale."], ["Can I use a roll towel for a newborn?", "Yes, it is soft cotton terry. Many parents use it as a spare or for drying hands and faces."], ["Is it a good gift?", "Yes. It looks neat when rolled and does not depend on a baby's size."], ["Which colour will I get?", "Colours are assorted and sent as available."]]
+  },
+  {
+    slug: "embroidered-baby-towel-care", path: "/guides/embroidered-baby-towel-care/", icon: "bi-stars", cat: "Care guides",
+    title: "Embroidered Baby Towel Care", h1: "Embroidered Baby Towel Care: How to Wash and Store",
+    desc: "How to care for an embroidered baby towel: first wash, detergent, drying and storage, so the stitching stays neat and the terry stays soft.",
+    ur: "Embroidered towel ko pehli dafa alag dhoyein, halka detergent istemal karein, bleach nahi. Dhone ke baad towel ko jhaar kar sukhayein. Kadhai wali taraf ko zyada na ragdein.",
+    products: ["baby-towel-embroidery", "baby-towel-jacquard"],
+    takeaways: ["Wash a new towel once on its own.", "Use a gentle detergent and no bleach.", "Avoid rubbing the stitched area hard.", "Dry fully, then fold and store in a clean, dry place."],
+    body: [
+      P("An embroidered baby towel carries a stitched motif on top of soft terry cotton. The stitching looks lovely, and with a few simple habits, it stays neat for a long time."),
+      H("First wash"),
+      P("Wash a new embroidered towel once on its own before using it. This removes dust from packing. Check the stitching afterwards, and trim any loose thread carefully with scissors. Do not pull a loose thread."),
+      H("Detergent and water"),
+      UL(["Use a gentle detergent in the amount written on the pack.", "Avoid bleach.", "Use cool or lukewarm water and a gentle cycle.", "Do not overload the machine, so the towel can rinse well."]),
+      H("Stains"),
+      P("Rinse a stain with cool water as soon as possible. Avoid scrubbing the embroidered area, since friction can pull at the stitching."),
+      H("Drying"),
+      P("Shake the towel out to lift the loops, then dry it fully. Dry in the shade if you want to protect the colours. A towel that is not fully dry can smell musty."),
+      H("Storing"),
+      P("Fold the towel with the embroidery facing outwards, and store it in a clean, dry place. If you keep it as a gift, wrap it only after it is completely dry."),
+      H("Check regularly"),
+      P("Look at the stitching from time to time. If you spot a loose thread, trim it early, so it does not snag."),
+      H("Jacquard towels"),
+      P("A jacquard towel has its pattern woven into the fabric, so it does not carry stitching on top. The same care rules apply: gentle detergent, no bleach and full drying.")
+    ],
+    faq: [["Can I machine wash an embroidered towel?", "Yes, on a gentle cycle with a mild detergent, unless the care label says otherwise."], ["How do I deal with a loose thread?", "Trim it carefully with scissors. Do not pull it."], ["Can I use bleach?", "No. Bleach can damage the fabric and the stitching."], ["How should I dry it?", "Shake it out and dry it fully, in the shade if you want to protect the colours."]]
+  },
+  {
+    slug: "baby-towel-detergent", path: "/guides/baby-towel-detergent/", icon: "bi-moisture", cat: "Care guides",
+    title: "Baby Towel Ke Liye Detergent", h1: "Baby Towel Ke Liye Detergent: What to Use and Avoid",
+    desc: "Which detergent to use for baby towels and what to avoid: mild detergent, correct amount, no bleach and good rinsing for soft towels.",
+    ur: "Baby towel ke liye halka, mild detergent istemal karein aur pack par likhi miqdar se zyada na dalein. Bleach se bachein, achi tarah rinse karein, aur towel ko jhaar kar sukhayein.",
+    products: ["baby-towel-embroidery", "bath-towel-pata"],
+    takeaways: ["Choose a mild detergent and use the amount on the pack.", "Avoid bleach.", "Rinse well so no residue is left in the loops.", "If your baby has sensitive skin, ask your doctor which detergent to use."],
+    body: [
+      P("The detergent you use affects how soft a towel feels and how well it absorbs. Here is a simple approach for baby towels."),
+      H("Choose a mild detergent"),
+      P("Look for a mild detergent, and read the pack. For a new baby, many parents prefer a gentle option. If your baby has sensitive skin, ask your doctor which detergent suits you. We do not recommend a specific brand."),
+      H("Use the right amount"),
+      P("More detergent does not mean cleaner towels. Extra detergent can remain in the loops, making the towel stiff and less absorbent. Use the amount written on the pack for the size of your load."),
+      H("Avoid bleach and strong stain removers"),
+      P("Bleach can damage cotton fibres and leave residue. Strong stain removers can also be harsh on baby items. Rinse stains with cool water as soon as possible and wash as usual."),
+      H("Rinse well"),
+      P("Choose a cycle with a good rinse, and do not overload the machine. Towels need room to move, so the water can carry the detergent away."),
+      H("Fabric softener"),
+      P("Fabric softener can coat towel fibres and reduce absorbency, so many parents skip it for towels."),
+      H("Wash separately at first"),
+      P("Wash new towels on their own once before the first use. Wash dark and multi-colour towels separately for the first few washes."),
+      H("Drying"),
+      P("Shake the towel out and dry it fully before folding. This helps the loops stay fluffy.")
+    ],
+    faq: [["Can I use any detergent for baby towels?", "A mild detergent is a common choice. Ask your doctor if your baby has sensitive skin."], ["Should I use fabric softener?", "Many parents skip it, since it can reduce absorbency."], ["Why does my towel feel stiff?", "Too much detergent, a poor rinse or drying without shaking can cause stiffness."], ["Is bleach safe on baby towels?", "We do not recommend it, as it can damage the fabric."]]
+  },
+  {
+    slug: "newborn-ko-kitne-vest-chahiye", path: "/guides/newborn-ko-kitne-vest-chahiye/", icon: "bi-brightness-low", cat: "Care guides",
+    title: "Newborn Ko Kitne Vest Chahiye?", h1: "Newborn Ko Kitne Vest Chahiye? A Practical Answer",
+    desc: "How many vests a newborn needs, how to choose between white and colour, and how to plan for washing and size changes.",
+    ur: "Newborn ke liye 4 se 6 vests se shuruaat karna aam tor par theek hota hai. Safed vest har outfit ke neeche pehna ja sakta hai. Do sizes ke darmiyan ho to bara size lein.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour", "baby-vest-colour-xl-xxl"],
+    takeaways: ["Four to six vests is a common starting point.", "White vests go under everything; colours hide marks.", "Choose the larger size if you are between sizes.", "Plan around your washing routine."],
+    body: [
+      P("The vest is the layer a baby wears most, so it makes sense to have several. But how many is enough? Here is a practical way to decide."),
+      H("Count your changes"),
+      P("Newborns often need a change of vest more than once a day, due to milk, spills and nappy leaks. If you expect two to three changes a day and wash every second day, four to six vests is a sensible start."),
+      H("White or colour?"),
+      UL(["White vests are plain, easy to match and show a clean look.", "Colour vests hide small marks and add variety.", "Many parents buy a mix of both."]),
+      H("Which size?"),
+      P("Our vests come in S, M and L, and the colour vest is also available in XL and XXL. Take the larger size when your baby is between two sizes, since babies grow quickly and cotton can shrink slightly. Send your baby's age and weight on WhatsApp if you want a suggestion."),
+      H("Summer and winter"),
+      P("In warm weather, a vest on its own is comfortable indoors. In cool weather, a vest works as a base layer under a romper or sweater. The same vests can be used all year with different layers on top."),
+      H("Hospital bag"),
+      P("Pack four to six vests in the hospital bag, and ask your hospital what it provides. See the hospital bag checklist for the full list."),
+      H("Care"),
+      P("Wash new vests once before use with a mild detergent and no bleach. Dry fully before folding.")
+    ],
+    faq: [["How many vests does a newborn need?", "Four to six is a common starting point."], ["Are white vests better?", "They are easy to match, and many parents like them. Colour vests hide marks."], ["Which size should I buy?", "The larger size if your baby is between two sizes."], ["Do vests suit winter?", "Yes, as a base layer under other clothes."]]
+  },
+  {
+    slug: "baby-vest-shrink-se-kaise-bachayen", path: "/guides/baby-vest-shrink-se-kaise-bachayen/", icon: "bi-arrows-collapse", cat: "Care guides",
+    title: "Baby Vest Shrink Se Kaise Bachayen", h1: "Baby Vest Shrink Se Kaise Bachayen: Simple Tips",
+    desc: "How to stop a cotton baby vest from shrinking: wash temperature, drying, sizing up and simple habits to keep the fit.",
+    ur: "Cotton vest ko shrink se bachane ke liye thande ya nimgarm pani mein gentle cycle par dhoyein, tez garmi se bachayen, aur sukhane ke baad jhaar kar rakhein. Khareedte waqt bara size lena bhi madadgar hai.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour"],
+    takeaways: ["Cotton can shrink slightly, especially in hot water and strong heat.", "Wash in cool or lukewarm water on a gentle cycle.", "Avoid very high heat when drying.", "Buy the larger size when you are between sizes."],
+    body: [
+      P("Cotton is soft and breathable, but it is a natural fibre, and it can shrink a little, particularly the first few times it is washed. Here is how to keep the fit."),
+      H("Why cotton shrinks"),
+      P("Fibres relax and tighten in heat and water. High heat in washing or drying can make a cotton vest smaller. The effect is usually slight, but with a baby, a little matters."),
+      H("Wash cool"),
+      UL(["Use cool or lukewarm water.", "Choose a gentle cycle.", "Do not overload the machine.", "Read the care label on the item first."]),
+      H("Dry gently"),
+      P("Avoid very high heat. Shake the vest to loosen it, then dry it in the shade or in the open air. Dry fully before folding."),
+      H("Do not stretch it wet"),
+      P("Wet cotton can lose shape if it is pulled. Lay the vest flat or hang it by the shoulders."),
+      H("Choose a size with room"),
+      P("The simplest way to deal with shrinkage is to buy the larger size when you are between sizes. A slightly roomy vest is easy to put on, and it can be worn for longer as the baby grows."),
+      H("First wash"),
+      P("Wash new vests once before first use, following the same gentle method.")
+    ],
+    faq: [["Will a baby vest shrink?", "Cotton can shrink slightly, especially with high heat."], ["What temperature should I wash at?", "Cool or lukewarm, on a gentle cycle, unless the label says otherwise."], ["Can I tumble dry?", "Avoid very high heat. Air drying is gentler."], ["Which size should I buy to allow for shrinkage?", "The larger size if you are between two."]]
+  },
+  {
+    slug: "baby-romper-kaise-chunein", path: "/guides/baby-romper-kaise-chunein/", icon: "bi-balloon-heart", cat: "Buying guides",
+    title: "Baby Romper Kaise Chunein", h1: "Baby Romper Kaise Chunein: A Buying Guide",
+    desc: "How to choose a baby romper: fabric, snap closure, size and layering, with simple checks before you buy.",
+    ur: "Baby romper mein naram cotton, snap buttons aur sahi size dekhein. Size mein shak ho to bara lein. Neeche cotton vest pehnayen to romper ek mukammal outfit ban jata hai.",
+    products: ["bodysuit-rose-white", "baby-vest-colour"],
+    takeaways: ["Choose soft cotton, such as interlock cotton.", "Snap buttons make changes quick.", "Take the larger size if you are unsure.", "Layer over a vest for a complete outfit."],
+    body: [
+      P("A romper is a one-piece outfit and one of the most useful items in a baby's wardrobe. Here is what to check."),
+      H("Fabric"),
+      P("Look for soft cotton. Interlock cotton, used in our romper, is a fine-knit fabric that feels smooth on skin and keeps its shape after washing."),
+      H("Closure"),
+      P("Snap buttons make changes quicker than a pull-on neckline. You can open the snaps at the bottom or the front, which is helpful at night and with a baby who dislikes being dressed."),
+      H("Size"),
+      P("Our romper comes in S, M and L. If your baby is between two sizes, choose the larger one. A romper that is too tight is hard to snap, and babies grow fast. Send your baby's age and weight on WhatsApp for a suggestion."),
+      H("Check the details"),
+      UL(["Are the snaps firmly attached?", "Is the neckline soft?", "Are the seams flat and smooth?", "Is the fabric the right weight for your weather?"]),
+      H("Layering"),
+      P("Wear a plain cotton vest underneath for a complete outfit. In warm weather, a light romper may be enough. In cooler weather, add a thin layer."),
+      H("Care"),
+      P("Wash once before use, gently, with a mild detergent and no bleach, and dry fully. Snap the buttons before washing to protect them."),
+      H("How many"),
+      P("Three or four rompers is a common starting point, so that you can rotate through the day and night.")
+    ],
+    faq: [["Is a romper better than separate clothes?", "A romper is one piece and quick to change, so many parents like it for newborns."], ["Which size should I choose?", "The larger size when you are unsure."], ["Do I need a vest underneath?", "Many parents add one for an extra soft layer and for layering."], ["How many rompers do I need?", "Three or four is a common starting point."]]
+  },
+  {
+    slug: "baby-vest-kaise-wash-karein", path: "/guides/baby-vest-kaise-wash-karein/", icon: "bi-water", cat: "Care guides",
+    title: "Baby Vest Kaise Wash Karein", h1: "Baby Vest Kaise Wash Karein: Step-by-Step",
+    desc: "How to wash baby vests step by step: sorting, detergent, water temperature, drying and storing, to keep combed cotton soft and in shape.",
+    ur: "Baby vest ko pehli dafa alag dhoyein, halka detergent aur thanda ya nimgarm pani istemal karein, bleach nahi. Sukhane ke baad poori tarah dry kar ke fold karein.",
+    products: ["baby-vest-colour-mint", "baby-vest-colour"],
+    takeaways: ["Wash new vests once before use.", "Sort whites, lights and darks.", "Use cool water, mild detergent and no bleach.", "Dry fully before folding."],
+    body: [
+      P("Baby vests are washed often, so a simple routine saves time and keeps them soft. Always follow the care label on the item first."),
+      H("Step 1: sort"),
+      UL(["White vests together.", "Light colours together.", "Dark and multi-colour vests on their own, especially for the first few washes."]),
+      H("Step 2: choose the detergent"),
+      P("Use a mild detergent in the amount written on the pack. Avoid bleach."),
+      H("Step 3: choose the cycle"),
+      P("A gentle cycle in cool or lukewarm water works for most cotton vests. Do not overload the machine."),
+      H("Step 4: rinse"),
+      P("Make sure the vests are rinsed well, so that no detergent stays in the fabric."),
+      H("Step 5: dry"),
+      P("Shake each vest and dry it fully, in the shade or open air. Avoid very high heat, which can shrink cotton."),
+      H("Step 6: fold and store"),
+      P("Fold the vests when they are completely dry and store them in a clean, dry place."),
+      H("Stains"),
+      P("Rinse stains with cool water as soon as possible, then wash as usual. Do not rub hard."),
+      H("Hand wash option"),
+      P("If you prefer to hand wash, use cool water and a small amount of mild detergent. Rinse until the water is clear and squeeze gently, without twisting.")
+    ],
+    faq: [["How often should I wash baby vests?", "After each wear if they are dirty or sweaty. Follow your routine and the care label."], ["Can I wash vests with towels?", "It is better to wash vests with similar light items. Wash towels separately."], ["Should I wash a new vest?", "Yes. Wash it once before the first use."], ["Can I tumble dry?", "Avoid very high heat. Air drying is gentler."]]
+  }
+];
+module.exports = { META, EXTRA };
