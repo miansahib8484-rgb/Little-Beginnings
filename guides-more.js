@@ -3,6 +3,11 @@
 // Rules: no medical claims, no invented experience, no product specs we do not know.
 const P = (t) => ["p", t], H = (t) => ["h", t], UL = (a) => ["ul", a];
 const HC = ["HealthyChildren.org, from the American Academy of Pediatrics", "https://www.healthychildren.org/"];
+const D = require("./assets/js/data.js");
+const money = (n) => "Rs. " + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+const pr = (slug) => { const p = D.PRODUCTS.find((x) => x.slug === slug); return p.sale || p.price; };
+const HOOD = D.PRODUCTS.filter((p) => ["bath-towels", "embroidered-towels"].some((c) => D.inCat(p, c)) || ["super-soft-chic", "super-soft-chic-peach"].includes(p.slug)).map((p) => p.sale || p.price);
+const HOODLO = Math.min(...HOOD), HOODHI = Math.max(...HOOD);
 
 // Headings and Roman Urdu summaries for the guides that already existed (keyed by slug)
 const META = {
@@ -338,6 +343,271 @@ const EXTRA = [
       P("If you prefer to hand wash, use cool water and a small amount of mild detergent. Rinse until the water is clear and squeeze gently, without twisting.")
     ],
     faq: [["How often should I wash baby vests?", "After each wear if they are dirty or sweaty. Follow your routine and the care label."], ["Can I wash vests with towels?", "It is better to wash vests with similar light items. Wash towels separately."], ["Should I wash a new vest?", "Yes. Wash it once before the first use."], ["Can I tumble dry?", "Avoid very high heat. Air drying is gentler."]]
+  },
+  /* ===== SEO gap pages (v31): winter, hamper, 5 pcs gift set, Lahore clothes, hooded towel price, shawl, Roman Urdu ===== */
+  {
+    slug: "newborn-winter-clothes-pakistan", path: "/seasons/newborn-winter-clothes-pakistan/", icon: "bi-snow2", cat: "Seasons",
+    title: "Newborn Winter Clothes in Pakistan", h1: "Newborn Winter Clothes in Pakistan: What to Buy and How to Layer",
+    desc: "A simple guide to newborn winter clothes in Pakistan: layers, shawls, suits and what to keep ready for the first cold weeks.",
+    ur: "Sardi mein bache ko aik bhari kapre ke bajaye halke layers pehnayein: vest, suit, upar shawl. Layers kam ya ziada karna asaan hota hai. Fikr ho to apne doctor se pooch lein.",
+    products: ["super-soft-shawl-karhai", "jhabla-3pcs-plain-karhai", "baby-suit-mint-prince", "super-soft-chic"],
+    takeaways: ["Several thin layers are easier to adjust than one thick piece.", "A soft shawl is useful for the car, the visit to the doctor and the hospital.", "Keep a spare set ready, because babies change often.", "If you are unsure how warm your baby should be, ask your doctor or midwife."],
+    body: [
+      P("The first cold weeks with a newborn can feel confusing. You do not want your baby to be cold, and you do not want to pile on too much either. The simplest idea is layers. A few soft pieces you can add or take off are easier to manage than one heavy outfit."),
+      H("Start with a soft base layer"),
+      P("A cotton vest sits next to the skin and is easy to wash often. Over it you can put a romper or a suit. Cotton is soft and breathable, so it is a comfortable base for any weather."),
+      H("Add a suit or jhabla set on top"),
+      P("A 3 pcs jhabla set or a baby suit with a cap, shirt and trouser makes a complete outfit in one go. These sets are simple to put on, which matters when you are changing the baby in the middle of the night. Our MBG suits come on a hanger card, so they also work as a gift."),
+      H("Keep a soft shawl nearby"),
+      P("A shawl is the piece you will reach for most. Use it when you carry the baby from one room to another, in the car, or at the doctor's clinic. It is easy to add and easy to take off when the room warms up."),
+      H("Do not forget the hooded towel"),
+      P("After a bath, wrap the baby in a hooded towel straight away. A hood helps cover the head while you dry the baby, and the soft terry cloth is quick to dry with. Bath time is also the moment when babies feel the cold most, so keep the room closed and the towel ready."),
+      H("A simple winter checklist"),
+      UL(["3 to 4 cotton vests", "2 to 3 jhabla sets or suits", "1 or 2 soft shawls", "1 hooded towel for bath time", "A spare set for the hospital bag or the car"]),
+      H("Fit matters more than thickness"),
+      P("Clothes that are too tight are uncomfortable, and clothes that are too loose can slip. If your baby is between two sizes, take the larger one, since babies grow fast. Wash every new piece once with a gentle detergent before the first wear."),
+      H("Ordering before the cold arrives"),
+      P("Send your order on WhatsApp and pay in advance. Lahore orders are delivered the same day once payment is confirmed, and other cities take 2 to 5 working days. See our winter collection for the current pieces.")
+    ],
+    faq: [["How many layers does a newborn need in winter?", "There is no single rule, because rooms and homes differ. Start with a vest and an outfit, then add a shawl when needed, and ask your doctor if you are unsure."], ["Is a shawl enough for going outside?", "A shawl is a useful extra layer for short trips. Ask your doctor about taking a very young baby out in cold weather."], ["Should I wash winter clothes before use?", "Yes. Wash new clothes once with a gentle detergent, dry them completely and store them in a clean place."], ["Do you deliver winter items in Lahore the same day?", "Yes, for paid and confirmed orders. Other cities take 2 to 5 working days."]]
+  },
+  {
+    slug: "newborn-gift-hamper-lahore", path: "/gifts/newborn-gift-hamper-lahore/", icon: "bi-gift", cat: "Gifts",
+    title: "Newborn Gift Hamper Ideas in Lahore", h1: "Newborn Gift Hamper in Lahore: Three Easy Combinations",
+    desc: "Build a newborn gift hamper in Lahore from soft towels, suits and shawls. Three combinations with prices, and same-day delivery in Lahore.",
+    ur: "Hamper ke liye 2 ya 3 cheezein chunein: ek towel ya shawl, ek suit aur ek gift pack. Neeche teen combinations hain. WhatsApp par hamein batayein ke gift hai, hum aap ki madad karenge.",
+    products: ["baby-towel-embroidery", "baby-vest-colour-mint", "super-soft-shawl-karhai", "jhabla-3pcs-plain-karhai", "gift-pack-5pc-mbg", "super-soft-chic", "baby-suit-yellow-striped"],
+    takeaways: ["A good hamper is two or three useful items, not a big box of things.", "Choose by budget: the three combinations below start at a simple set.", "Lahore orders are delivered the same day after payment is confirmed.", "Message us on WhatsApp and say it is a gift, and ask about gift packing."],
+    body: [
+      P("When a new baby arrives, most families want to bring something that will actually get used. A hamper of two or three soft, useful pieces is usually better than a large box of items. Here are three combinations you can order together, with the prices at the time of writing."),
+      H("Hamper 1: the simple welcome set"),
+      P(`A hooded embroidered baby towel and a 3 pcs baby suit in combed cotton. Together they come to ${money(pr("baby-towel-embroidery") + pr("baby-vest-colour-mint"))}. It is a practical gift for a baby shower or a first visit.`),
+      H("Hamper 2: the cosy winter set"),
+      P(`A soft karhai shawl and a 3 pcs plain karhai jhabla set. Together ${money(pr("super-soft-shawl-karhai") + pr("jhabla-3pcs-plain-karhai"))}. Good for the cold months, when a shawl and a soft suit are used every day.`),
+      H("Hamper 3: the complete gift"),
+      P(`The 5 Pcs Gift Pack from MBG, a super soft hooded towel and an MBG baby suit on a hanger card. Together ${money(pr("gift-pack-5pc-mbg") + pr("super-soft-chic") + pr("baby-suit-yellow-striped"))}. This is the one to pick when you want the gift to feel generous.`),
+      H("How to order a hamper"),
+      P("Add the items to your bag, or send the list on WhatsApp. Tell us it is a gift, give the delivery address and the name of the receiver, and ask about gift packing. Payment is in advance."),
+      H("Delivery in Lahore"),
+      P("Lahore orders are delivered the same day once your payment is confirmed. We deliver in DHA, Gulberg, Model Town and across the city. For a baby shower or a hospital visit, order the day before so you have time to check everything."),
+      H("Choosing for a girl or a boy"),
+      P("Soft yellow, mint, cream and beige work for any baby. If you know the baby's name or colour theme, mention it on WhatsApp and we will help you pick.")
+    ],
+    faq: [["Do you sell a ready-made hamper box?", "We sell the items individually. You choose two or three pieces, and you can ask us about gift packing on WhatsApp."], ["Can you deliver a gift to a hospital in Lahore?", "Share the hospital name and the room details on WhatsApp. Paid and confirmed Lahore orders are delivered the same day, subject to the hospital's visiting rules."], ["How much should a newborn gift cost?", "There is no fixed amount. The combinations above show what works at different budgets."], ["Is the payment in advance?", "Yes. Send your order on WhatsApp, pay in advance and we dispatch after confirmation."]]
+  },
+  {
+    slug: "newborn-gift-set-5-pcs-pakistan", path: "/gifts/newborn-gift-set-5-pcs-pakistan/", icon: "bi-box2-heart", cat: "Gifts",
+    title: "Newborn Gift Set 5 Pcs in Pakistan", h1: "Newborn Gift Set 5 Pcs in Pakistan: What to Look For",
+    desc: "A 5 pcs newborn gift set is a ready gift in one pack. See our MBG gift pack and 5 pcs suits, with prices and same-day Lahore delivery.",
+    ur: "5 pcs gift set aik hi pack mein tayyar tohfa hota hai. Hamare paas MBG ka 5 Pcs Gift Pack aur 5 pcs suits hain. Size ke liye WhatsApp par poochein.",
+    products: ["gift-pack-5pc-mbg", "baby-suit-yellow-striped", "baby-suit-blue-striped", "baby-suit-mint-prince", "baby-suit-beige-prince"],
+    takeaways: ["A 5 pcs set is a ready gift: nothing to wrap or match.", "Check the brand, the colours and what is in the pack before you buy.", "Our MBG sets come on a hanger card or in a gift pack.", "Order on WhatsApp and pay in advance. Lahore delivery is same day."],
+    body: [
+      P("A 5 pcs newborn gift set is popular for one simple reason: it saves time. You do not have to put items together, and the receiver gets a complete present. Here is what to check before you choose one."),
+      H("Check what is inside"),
+      P("Sets are not all the same. Some are made of several small baby pieces, others have a mix of clothes and accessories. Look at the photos and the description, and ask us on WhatsApp if something is not clear."),
+      H("Pick a brand you can trust"),
+      P("Our 5 pcs sets are from MBG. The 5 Pcs Gift Pack comes in a clear pack and is easy to hand over, and the Born Baby Collection suits come on a hanger card."),
+      H("Choose the colour"),
+      P("Yellow stripes and blue stripes are cheerful and work for any baby. Mint and beige with a Prince design are calmer and good for a boy or for anyone who likes soft colours."),
+      H("Think about size"),
+      P("Newborn gifts are often given before the baby is born, so ask the parents if you can. If you are not sure, ask us for the sizes of the set on WhatsApp before you order."),
+      H("A set for every budget"),
+      P(`The 5 Pcs Gift Pack is ${money(pr("gift-pack-5pc-mbg"))}. The MBG baby suits are ${money(pr("baby-suit-yellow-striped"))} each.`),
+      H("Delivery"),
+      P("Send your order on WhatsApp and pay in advance. Lahore orders are delivered the same day once payment is confirmed, and other cities take 2 to 5 working days.")
+    ],
+    faq: [["What is in the 5 pcs gift set?", "Please check the product page and photos. If you need the exact pieces, ask us on WhatsApp and we will tell you before you order."], ["Which set is best for a baby shower?", "The hanger card suits are easy to present, and the gift pack is the lowest priced of the five."], ["Can I choose the colour?", "Yes. Each colour is a separate product, so pick the one you like."], ["How fast is delivery?", "Same day in Lahore after payment, and 2 to 5 working days in other cities."]]
+  },
+  {
+    slug: "newborn-baby-clothes-lahore", path: "/guides/newborn-baby-clothes-lahore/", icon: "bi-geo-alt", cat: "Buying guides",
+    title: "Newborn Baby Clothes in Lahore", h1: "Newborn Baby Clothes in Lahore: What to Buy Before the Baby Arrives",
+    desc: "A simple list of newborn baby clothes to buy in Lahore: vests, suits, rompers, shawls and towels, with same-day delivery in DHA, Gulberg and Model Town.",
+    ur: "Lahore mein newborn ke liye vests, suits, rompers, shawl aur towels kaafi hote hain. Paid orders Lahore mein usi din deliver hote hain. Size ke liye bara size chunein.",
+    products: ["baby-vest-colour", "bodysuit-rose-white", "jhabla-3pcs-plain-karhai", "baby-suit-mint-prince", "super-soft-shawl-karhai"],
+    takeaways: ["Start with 4 to 6 vests, 2 to 3 sets and a soft shawl.", "Choose one size larger if you are between sizes.", "Wash everything once before the first wear.", "Lahore orders are delivered the same day after payment."],
+    body: [
+      P("If you are in Lahore and expecting a baby, you will probably shop in the last month and then fill the gaps after the birth. Online ordering helps with that, because the missing item can come to your door the same day. Here is a clear list of what newborn babies actually wear."),
+      H("The basics"),
+      UL(["4 to 6 cotton vests for layering", "2 to 3 jhabla sets or baby suits", "2 rompers with snap buttons", "1 soft shawl or wrapping sheet", "2 hooded towels, one in use and one spare"]),
+      H("What suits Lahore's weather"),
+      P("In the hot months, plain cotton vests and light rompers are enough. In winter, add a soft shawl and a jhabla set or suit. A few thin layers are easier to manage than one heavy outfit."),
+      H("Sizes for newborns"),
+      P("Babies grow quickly, so buying too many of the smallest size is a common mistake. Buy a few in the smallest size and then move on to the next one. If you are unsure, take the larger size."),
+      H("Where we deliver in Lahore"),
+      P("We deliver in DHA, Gulberg, Model Town and across the city. Paid and confirmed orders are delivered the same day."),
+      H("Gift or home use"),
+      P("The same pieces work as gifts. A suit on a hanger card or a gift pack is easy to give at a baby shower or a hospital visit."),
+      H("How to order"),
+      P("Add the items to your bag, send the order on WhatsApp and pay in advance. If the order is a gift, tell us so we can help with the details.")
+    ],
+    faq: [["Which size should I buy for a newborn?", "Buy a few in the smallest size and then move up. If you are between sizes, take the larger one."], ["Do you deliver the same day in Lahore?", "Yes, for paid and confirmed orders."], ["Can I get clothes for the hospital bag?", "Yes. See our hospital bag checklist for what to pack, and order early."], ["Is the fabric soft?", "Our vests are combed cotton and the towels are cotton terry. Please read each product page for the details."]]
+  },
+  {
+    slug: "hooded-baby-towel-price-in-pakistan", path: "/guides/hooded-baby-towel-price-in-pakistan/", icon: "bi-tag", cat: "Buying guides",
+    title: "Hooded Baby Towel Price in Pakistan", h1: "Hooded Baby Towel Price in Pakistan: What You Pay For",
+    desc: `Hooded baby towel price in Pakistan explained: what changes the price, what to check, and our range from ${money(HOODLO)}.`,
+    ur: "Hooded baby towel ki price size, fabric aur embroidery par hoti hai. Hamare hooded towels ki range neeche di gayi hai. Jo towel khareedein, uska fabric aur size zaroor check karein.",
+    products: ["bath-towel-pata", "baby-towel-embroidery", "super-soft-chic", "bath-towel-multi-light"],
+    takeaways: [`Our hooded baby towels start at ${money(HOODLO)} and go up to ${money(HOODHI)}.`, "Size, fabric and embroidery are the main things that change the price.", "Check the fabric and the size before you compare prices.", "Buy two: one in use, one spare."],
+    body: [
+      P("When you search for a hooded baby towel, you will find prices that differ a lot. This is normal, because the towels themselves are different. Before you compare prices, compare the things that make the price."),
+      H("What changes the price"),
+      UL(["Fabric: soft cotton terry feels different from thin cloth.", "Size: a bigger towel wraps the baby better and costs more to make.", "Embroidery: a stitched bear or another design adds work.", "Brand and packaging: some towels come in a gift pack."]),
+      H("Our range"),
+      P(`Our hooded baby towels are from ${money(HOODLO)} to ${money(HOODHI)}. The bath towel range with a pata border and the multi-colour stripes are at the lower end, and the embroidered bear towels and super soft hooded towels are higher. Open any product to see its price and photos.`),
+      H("What to check before you buy"),
+      UL(["Look for soft cotton terry that feels gentle on your cheek.", "Check the size is big enough to wrap your baby.", "Check the colours in the photos, and ask for a real photo on WhatsApp.", "Think about washing: darker stripes should be washed separately at first."]),
+      H("How many do you need?"),
+      P("Two is a good number. One is in use and the other is drying. If you also give baths often, add a third."),
+      H("Delivery"),
+      P("Send your order on WhatsApp and pay in advance. Lahore orders are delivered the same day after payment, and other cities take 2 to 5 working days.")
+    ],
+    faq: [["What is the price of a hooded baby towel?", `Our hooded baby towels are from ${money(HOODLO)} to ${money(HOODHI)}, depending on the model.`], ["Why do hooded towel prices differ so much?", "Fabric, size, embroidery and brand all change the price."], ["Is there a sale?", "A few of our products are on sale. See the sale page for the current prices."], ["Can I see a real photo before I order?", "Yes. Ask for a real photo on WhatsApp."]]
+  },
+  {
+    slug: "baby-shawl-wrapping-sheet-pakistan", path: "/guides/baby-shawl-wrapping-sheet-pakistan/", icon: "bi-wind", cat: "Buying guides",
+    title: "Baby Shawl and Wrapping Sheet in Pakistan", h1: "Baby Shawl and Wrapping Sheet in Pakistan: How to Choose",
+    desc: "How to choose a baby shawl or wrapping sheet in Pakistan: fabric, size and use, with our soft karhai shawls in bear, rabbit and cars designs.",
+    ur: "Baby shawl aise chunein jo naram ho, bache ke liye khula na ho aur dhone mein aasan ho. Hamare soft karhai shawls bear, rabbit aur cars designs mein hain.",
+    products: ["super-soft-shawl-karhai", "super-soft-shawl-karhai-pink-bear", "super-soft-shawl-karhai-beige-bear", "super-soft-shawl-karhai-navy-rabbit", "super-soft-shawl-karhai-cars"],
+    takeaways: ["A baby shawl should feel soft, and be easy to wash.", "Pick a design you like, because you will use it often.", "A shawl is useful in the car, at the doctor and at home.", "Wash a new shawl once before the first use."],
+    body: [
+      P("A baby shawl or wrapping sheet is one of those items that gets used every day. It is wrapped around the baby at home, put over the car seat on the way to the doctor, and taken to the hospital. Because it is used so much, it is worth choosing well."),
+      H("Check the fabric"),
+      P("Run it across your cheek. It should feel soft. Our shawls are made from a super soft fabric with a karhai finish."),
+      H("Think about the design"),
+      P("We have pink bear, beige bear, navy rabbit and cars designs, plus the original sheep design. Pick the one you like or one that matches the nursery."),
+      H("Size and use"),
+      P("Choose a shawl large enough to wrap your baby comfortably. If you are not sure, ask us on WhatsApp and we will help you decide."),
+      H("Washing and care"),
+      P("Wash with a gentle detergent and no bleach. Dry it completely. Wash it once before the first use."),
+      H("A good gift"),
+      P("A shawl is a common baby gift. Combine it with a jhabla set for a complete present."),
+      H("Delivery"),
+      P("Send your order on WhatsApp and pay in advance. Lahore orders are delivered the same day, other cities in 2 to 5 working days.")
+    ],
+    faq: [["What designs do you have?", "Sheep, pink bear, beige bear, navy rabbit and cars."], ["Is the shawl soft?", "It is made of a super soft fabric. Please read the product page for details."], ["Are the shawls on sale?", "Some are. See the sale page for the current prices."], ["Can I send it as a gift?", "Yes. Tell us it is a gift when you order on WhatsApp."]]
+  },
+  {
+    slug: "bache-ka-towel-kaisa-hona-chahiye", path: "/guides/bache-ka-towel-kaisa-hona-chahiye/", icon: "bi-droplet-half", cat: "Buying guides",
+    title: "Bache Ka Towel Kaisa Hona Chahiye?", h1: "Bache Ka Towel Kaisa Hona Chahiye? Aasan Guide",
+    desc: "Bache ka towel kaisa hona chahiye: naram cotton, sahi size, hood aur border. Newborn ke liye towel chunne ki aasan guide, Lahore mein same-day delivery.",
+    ur: "Bache ka towel naram cotton ka ho, itna bara ho ke bache ko lapet sake, aur hood ho to behtar. Do towel rakhein, aik istemal ke liye aur aik spare.",
+    products: ["baby-towel-embroidery", "bath-towel-pata", "super-soft-chic"],
+    takeaways: ["Towel naram aur cotton terry ka ho.", "Itna bara ho ke bache ko achi tarah lapet sake.", "Hood ho to sar dhakna aasan hota hai.", "Do towel rakhein: aik chal raha, aik spare."],
+    body: [
+      P("Naye bache ke liye towel kharidna bohot aam baat lagti hai, lekin ghalat towel se nehlane ka waqt mushkil ho jata hai. Naram towel mein bache ko sukhana aasan aur pur-sukoon hota hai. Neeche wo cheezein hain jo kharidne se pehle dekhni chahiyen."),
+      H("Fabric naram ho"),
+      P("Cotton terry sab se aam aur naram fabric hai. Towel ko apne gaal par lagayein. Agar aap ko woh kharabta hai to bache ke liye bhi theek nahi."),
+      H("Size sahi ho"),
+      P("Towel itna bara ho ke bache ko poori tarah lapet sake. Bohot chhota towel nehlane ke baad kaam nahi aata."),
+      H("Hood ka faida"),
+      P("Hood wala towel sar ko dhakne mein madad karta hai. Isi liye hooded towel newborn ke liye pasand kiya jata hai."),
+      H("Embroidery aur border"),
+      P("Embroidery wale towel mein bear ya koi design silai hoti hai. Pata border wala towel simple hota hai. Dono theek hain, apni pasand dekhein."),
+      H("Kitne towel chahiye"),
+      P("Kam az kam do. Aik istemal mein, aik sukhne mein. Agar roz nehlate hain to teesra bhi rakh sakte hain."),
+      H("Pehli dafa dho kar istemal karein"),
+      P("Naya towel pehli baar alag dho lein. Halka detergent istemal karein aur bleach se bachein."),
+      H("Order kaise karein"),
+      P("WhatsApp par order bhejein aur advance payment karein. Lahore mein paid order usi din deliver hota hai, baqi shehron mein 2 se 5 working din.")
+    ],
+    faq: [["Newborn ke liye konsa towel behtar hai?", "Naram cotton terry ka hooded towel, jo bache ko achi tarah lapet sake."], ["Hooded towel kyun?", "Hood sar ko dhakne mein madad karta hai."], ["Towel kitne chahiye?", "Kam az kam do."], ["Delivery kitne din mein hoti hai?", "Lahore mein usi din (paid order), baqi shehron mein 2 se 5 din."]]
+  },
+  {
+    slug: "nawzaida-bache-ke-kapre", path: "/guides/nawzaida-bache-ke-kapre/", icon: "bi-list-check", cat: "Buying guides",
+    title: "Nawzaida Bache Ke Kapre: Poori List", h1: "Nawzaida Bache Ke Kapre: Kitne Aur Konse Chahiye?",
+    desc: "Nawzaida bache ke kapre ki list: vests, suits, rompers, shawl aur towel. Kitne chahiye, konsa size lein aur Lahore mein same-day delivery.",
+    ur: "Nawzaida bache ke liye 4 se 6 vests, 2 se 3 suits ya jhabla sets, 2 rompers, aik shawl aur 2 towels kaafi hote hain. Size mein bara size lein.",
+    products: ["baby-vest-colour", "jhabla-3pcs-plain-karhai", "bodysuit-rose-white", "super-soft-shawl-karhai", "baby-towel-embroidery"],
+    takeaways: ["4 se 6 vests, 2 se 3 suits, 2 rompers.", "Aik shawl aur 2 towels bhi rakhein.", "Size mein do size ke darmiyan ho to bara lein.", "Sab kuch pehli dafa dho kar istemal karein."],
+    body: [
+      P("Bache ke aane se pehle sab se bara sawal yeh hota hai ke kapre kitne lein aur konse lein. Zyada kharidne ki zaroorat nahi, kyun ke bache jaldi barhte hain. Seedhi list yeh hai."),
+      H("Roz ke kapre"),
+      UL(["4 se 6 cotton vests", "2 se 3 jhabla sets ya suits", "2 rompers snap buttons wale", "Aik ghar wapsi ka outfit"]),
+      H("Lapetne aur nehlane ka saman"),
+      UL(["Aik naram shawl", "2 hooded towels: aik istemal mein, aik spare"]),
+      H("Size ka masla"),
+      P("Chhote size ke bohot zyada kapre na lein. Thore se chhote size lein aur phir agla size le lein. Agar do size ke darmiyan hon to bara size behtar hai."),
+      H("Pehli dafa dhona"),
+      P("Naye kapre aur towel pehli baar halke detergent se dho lein, bleach istemal na karein, aur poori tarah sukha kar rakhein."),
+      H("Gift ke liye"),
+      P("Agar kisi ke liye gift le rahe hain to suit ya gift pack asaan hota hai. WhatsApp par bata dein ke gift hai."),
+      H("Lahore mein delivery"),
+      P("Paid aur confirmed orders Lahore mein usi din deliver hote hain. Baqi shehron mein 2 se 5 working din lagte hain.")
+    ],
+    faq: [["Newborn ko kitne vests chahiye?", "4 se 6 ek achi shuruat hai."], ["Konsa size lein?", "Chhote size ke thore lein aur agla size baad mein. Darmiyan ho to bara lein."], ["Kapre dhone ke baad sikar jate hain?", "Cotton thora sikar sakta hai, is liye bara size behtar hai."], ["Gift bhej sakte hain?", "Haan, WhatsApp par bata dein."]]
+  },
+  {
+    slug: "baby-shawl-kaise-chunein", path: "/guides/baby-shawl-kaise-chunein/", icon: "bi-stars", cat: "Buying guides",
+    title: "Baby Shawl Kaise Chunein?", h1: "Baby Shawl Kaise Chunein? Naram Shawl Ki Pehchan",
+    desc: "Baby shawl kaise chunein: naram fabric, design, size aur dhone ka tareeqa. Hamare karhai shawls bear, rabbit aur cars designs mein, Lahore mein same-day delivery.",
+    ur: "Baby shawl naram ho, aap ki pasand ka design ho aur aasani se dhul jaye. Pehli dafa dho kar istemal karein.",
+    products: ["super-soft-shawl-karhai", "super-soft-shawl-karhai-pink-bear", "super-soft-shawl-karhai-navy-rabbit", "super-soft-shawl-karhai-cars"],
+    takeaways: ["Shawl naram ho, aap ke gaal par kharab na lage.", "Design bear, rabbit ya cars mein se chunein.", "Gaari, doctor aur ghar mein roz kaam aata hai.", "Pehli dafa dho kar istemal karein."],
+    body: [
+      P("Baby shawl ghar mein sab se zyada istemal hone wali cheez hoti hai. Isay bache ko lapetne, gaari mein dhakne aur hospital le jane mein istemal kiya jata hai. Is liye sahi chunna zaroori hai."),
+      H("Naram fabric"),
+      P("Shawl ko apne gaal par lagayein. Naram ho to theek hai. Hamare shawls super soft fabric ke hain."),
+      H("Design"),
+      P("Hamare paas sheep, pink bear, beige bear, navy rabbit aur cars designs hain. Jo pasand aaye chunein."),
+      H("Size"),
+      P("Itna bara ho ke bache ko araam se lapet sake. Agar pata na ho to WhatsApp par poochein."),
+      H("Dhona"),
+      P("Halka detergent, bleach nahi. Poori tarah sukhayen. Pehli dafa istemal se pehle ek baar dho lein."),
+      H("Gift"),
+      P("Shawl aur jhabla set ek acha gift ban jata hai."),
+      H("Order"),
+      P("WhatsApp par order bhejein, advance payment karein. Lahore mein usi din delivery, baqi shehron mein 2 se 5 din.")
+    ],
+    faq: [["Shawl kitne designs mein hain?", "Sheep, pink bear, beige bear, navy rabbit aur cars."], ["Kya naram hai?", "Super soft fabric hai, product page par detail dekh lein."], ["Sale mein hai?", "Kuch shawls sale mein hain, sale page dekhein."], ["Gift ke liye mil jayega?", "Haan, WhatsApp par gift likh dein."]]
+  },
+  {
+    slug: "sardi-mein-newborn-ke-kapre", path: "/guides/sardi-mein-newborn-ke-kapre/", icon: "bi-snow3", cat: "Seasons",
+    title: "Sardi Mein Newborn Ke Kapre", h1: "Sardi Mein Newborn Ke Kapre: Layers Kaise Pehnayein",
+    desc: "Sardi mein newborn ke kapre: halke layers, shawl, suit aur hooded towel. Aasan list aur Lahore mein same-day delivery.",
+    ur: "Sardi mein aik bhari kapre ke bajaye halke layers pehnayein: vest, suit aur upar shawl. Fikr ho to doctor se pooch lein.",
+    products: ["super-soft-shawl-karhai", "jhabla-3pcs-plain-karhai", "baby-suit-blue-striped", "super-soft-chic"],
+    takeaways: ["Halke layers pehnayein, bhari kapre nahi.", "Shawl hamesha paas rakhein.", "Nehlane ke baad foran hooded towel mein lapetein.", "Zyada fikr ho to doctor se poochein."],
+    body: [
+      P("Sardi mein naye bache ko kitna dhakna hai, ye har maa baap ka sawal hota hai. Sab se aasan tareeqa halke layers ka hai."),
+      H("Pehla layer: vest"),
+      P("Naram cotton vest bache ke jild ke saath rehta hai. Isay baar baar dhona aasan hai."),
+      H("Doosra layer: suit ya jhabla set"),
+      P("3 pcs jhabla set ya baby suit ek hi baar mein poora outfit ban jata hai."),
+      H("Teesra layer: shawl"),
+      P("Shawl ko gaari mein, doctor ke paas aur ghar ke andar istemal karein. Garmi ho to utar dein."),
+      H("Nehlane ke baad"),
+      P("Hooded towel taiyaar rakhein aur nehlane ke foran baad bache ko lapet lein. Kamra band rakhein."),
+      H("Fikr ho to"),
+      P("Agar aap ko pata na ho ke bache ko kitna garam rakhein, apne doctor ya midwife se poochein."),
+      H("Delivery"),
+      P("Lahore mein paid order usi din deliver hota hai, baqi shehron mein 2 se 5 working din.")
+    ],
+    faq: [["Sardi mein kitne layers pehnayein?", "Vest, suit aur upar shawl. Zaroorat ho to aur layer, aur doctor se poochein."], ["Shawl se kaam chal jata hai?", "Chhote safar ke liye shawl ek achi extra layer hai."], ["Naye kapre dho kar istemal karein?", "Haan, halke detergent se dho lein."], ["Lahore mein usi din delivery?", "Haan, paid order par."]]
+  },
+  {
+    slug: "newborn-baby-gift-kya-dein", path: "/guides/newborn-baby-gift-kya-dein/", icon: "bi-gift-fill", cat: "Gifts",
+    title: "Newborn Baby Gift Kya Dein?", h1: "Newborn Baby Gift Kya Dein? Aasan Ideas",
+    desc: "Newborn baby gift kya dein: towel, shawl, suit ya gift pack. Budget ke hisaab se aasan ideas aur Lahore mein same-day delivery.",
+    ur: "Naye bache ke liye towel, shawl, suit ya gift pack acha tohfa hai. Aik ya do cheezein chunein jo roz istemal hon.",
+    products: ["gift-pack-5pc-mbg", "baby-towel-embroidery", "super-soft-shawl-karhai", "baby-suit-yellow-striped"],
+    takeaways: ["Wo gift dein jo roz kaam aaye.", "Towel, shawl, suit ya gift pack asaan hain.", "Size nahi pata to gift pack ya shawl chunein.", "Lahore mein paid order usi din deliver hota hai."],
+    body: [
+      P("Naye bache ke liye gift lena bohot khushi ki baat hai, lekin kya lein ye pata nahi hota. Hamari salah yeh hai ke wo cheez dein jo roz kaam aaye."),
+      H("Towel"),
+      P("Hooded embroidered towel nehlane ke waqt kaam aata hai aur dekhne mein bhi pyara hai."),
+      H("Shawl"),
+      P("Naram shawl ghar, gaari aur doctor ke paas istemal hota hai. Size ka masla bhi nahi."),
+      H("Suit ya gift pack"),
+      P("MBG ke suits hanger card par aate hain aur gift ke liye tayyar lagte hain. 5 Pcs Gift Pack bhi aasan choice hai."),
+      H("Budget"),
+      P(`5 Pcs Gift Pack ${money(pr("gift-pack-5pc-mbg"))} ka hai aur MBG suit ${money(pr("baby-suit-yellow-striped"))} ka. Do cheezein mila kar hamper bhi ban sakta hai.`),
+      H("Delivery"),
+      P("WhatsApp par order bhejein aur gift likh dein. Lahore mein paid order usi din deliver hota hai.")
+    ],
+    faq: [["Sab se aasan gift kya hai?", "5 Pcs Gift Pack ya shawl, kyun ke size ka masla nahi."], ["Hospital mein gift bhej sakte hain?", "Hospital ka naam aur details WhatsApp par bhejein, aur hospital ke rules ka dhyan rakhein."], ["Gift mein note likh sakte hain?", "WhatsApp par bata dein."], ["Delivery kitne din mein?", "Lahore mein usi din, baqi shehron mein 2 se 5 din."]]
   }
 ];
 module.exports = { META, EXTRA };

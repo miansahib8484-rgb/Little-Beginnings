@@ -5,6 +5,17 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "littlebeginnings.pk"
+        }
+      ],
+      "destination": "https://www.littlebeginnings.pk/$1",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -75,8 +86,8 @@
       "permanent": true
     },
     {
-      "source": "/category-newborn-essentials.html",
-      "destination": "/newborn-essentials/",
+      "source": "/category-winter-collection.html",
+      "destination": "/winter-collection/",
       "permanent": true
     },
     {
@@ -87,6 +98,11 @@
     {
       "source": "/category-bath-essentials.html",
       "destination": "/bath-essentials/",
+      "permanent": true
+    },
+    {
+      "source": "/category-newborn-essentials.html",
+      "destination": "/newborn-essentials/",
       "permanent": true
     },
     {
@@ -272,6 +288,61 @@
     {
       "source": "/blog-baby-vest-kaise-wash-karein.html",
       "destination": "/guides/baby-vest-kaise-wash-karein/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-winter-clothes-pakistan.html",
+      "destination": "/seasons/newborn-winter-clothes-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-gift-hamper-lahore.html",
+      "destination": "/gifts/newborn-gift-hamper-lahore/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-gift-set-5-pcs-pakistan.html",
+      "destination": "/gifts/newborn-gift-set-5-pcs-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-baby-clothes-lahore.html",
+      "destination": "/guides/newborn-baby-clothes-lahore/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-hooded-baby-towel-price-in-pakistan.html",
+      "destination": "/guides/hooded-baby-towel-price-in-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-shawl-wrapping-sheet-pakistan.html",
+      "destination": "/guides/baby-shawl-wrapping-sheet-pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-bache-ka-towel-kaisa-hona-chahiye.html",
+      "destination": "/guides/bache-ka-towel-kaisa-hona-chahiye/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-nawzaida-bache-ke-kapre.html",
+      "destination": "/guides/nawzaida-bache-ke-kapre/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-baby-shawl-kaise-chunein.html",
+      "destination": "/guides/baby-shawl-kaise-chunein/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-sardi-mein-newborn-ke-kapre.html",
+      "destination": "/guides/sardi-mein-newborn-ke-kapre/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-newborn-baby-gift-kya-dein.html",
+      "destination": "/guides/newborn-baby-gift-kya-dein/",
       "permanent": true
     },
     {
@@ -615,6 +686,14 @@
       "source": "/(.*)",
       "headers": [
         {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-dQy9XssabBzBV03VBivo8aD2uS2B6PkdGU++ZiNxgFk=' 'sha256-9EqZ7lRnVM6bQvcBOZdtsiSMK1f3SrlBh0CeCBS0mGM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; frame-ancestors 'self'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
           "key": "X-Content-Type-Options",
           "value": "nosniff"
         },
@@ -628,7 +707,15 @@
         },
         {
           "key": "Permissions-Policy",
-          "value": "camera=(), microphone=(), geolocation=()"
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "X-Permitted-Cross-Domain-Policies",
+          "value": "none"
         }
       ]
     },
@@ -656,6 +743,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/vendor/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
         }
       ]
     }

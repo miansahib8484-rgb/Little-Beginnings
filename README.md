@@ -54,7 +54,7 @@ Format: `LB-YYMMDD-XXXX` (date + 4 random characters, e.g. LB-261128-K7QM). Gene
 ## Hosting on Vercel (littlebeginnings.pk)
 - `vercel.json` is written by `node build.js` (production build). It sets `cleanUrls`, `trailingSlash`, redirects every old `*.html` address to its clean URL, and adds cache and security headers. Do not edit it by hand: it is regenerated on every build.
 - In Vercel: import the project, leave the framework as "Other". Build command `node build.js`, output directory `dist` (already in vercel.json).
-- Add both `littlebeginnings.pk` and `www.littlebeginnings.pk` in Project > Domains and make the one without www the primary (the sitemap and canonicals use `https://littlebeginnings.pk`).
+- Add both `littlebeginnings.pk` and `www.littlebeginnings.pk` in Project > Domains and make the www one the primary (the sitemap and canonicals use `https://www.littlebeginnings.pk`, set in `SITE.url`) and redirect the other one to it.
 - `dist-local/` is only for opening the site from a folder on your computer. It is ignored by Vercel (`.vercelignore`).
 
 ## Customer reviews ("Our Happy Customers")

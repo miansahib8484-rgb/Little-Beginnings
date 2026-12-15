@@ -82,7 +82,7 @@ h1,h2{font-weight:500;letter-spacing:-.022em}
 .pcard{border-radius:22px;border-color:rgba(46,34,39,.09)!important;box-shadow:none;background:#fff}
 .pcard:hover{box-shadow:0 28px 46px -30px rgba(46,34,39,.5);border-color:rgba(217,168,78,.6)!important}
 .pc-img{background:linear-gradient(180deg,#FBF3EF,#fff);border-radius:0}
-.pc-cat{font-size:.68rem;letter-spacing:.09em;color:#8C7A82}
+.pc-cat{font-size:.68rem;letter-spacing:.09em;color:#6B5A63}
 .pc-n{font-weight:600;font-size:1rem}
 .pc-price strong{font-size:1.2rem;letter-spacing:-.01em}
 .pc-badge{border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.02em;padding:.26rem .72rem}
@@ -200,3 +200,14 @@ html.snow-on .snow-toggle i{animation:spin 9s linear infinite}
 /* dark buttons always have white text (e.g. "View all sale items") */
 a.btn-navy,a.btn-navy:hover,a.btn-navy:focus,a.btn-dark,a.btn-dark:hover{color:#fff;text-decoration:none}
 a.btn.btn-navy,a.btn.btn-navy:hover,a.btn.btn-navy:focus{color:#fff!important;text-decoration:none!important}
+
+/* sale badges: darker red so the white text is easy to read (contrast) */
+.pc-badge.sale,.sale.pc-badge,.qv-price em{background:#C42B24!important;color:#fff!important}
+
+/* listing pages: keep room for the product grid that JavaScript fills in, so the text below it does not jump (CLS) */
+#grid{min-height:560px}
+
+/* ---------- call-to-action box inside guides ---------- */
+.cta-box{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap;margin:1.8rem 0;padding:1.1rem 1.3rem;border:1px solid var(--card-line);border-radius:20px;background:linear-gradient(135deg,#FFF9E8,#FDF3EF)}
+.cta-box div{display:flex;flex-direction:column;gap:.15rem;min-width:220px;flex:1}.cta-box b{font-family:var(--display);font-weight:500;font-size:1.15rem;color:var(--plum)}.cta-box span{color:#5E4F57;font-size:.94rem}
+.cta-box .btn{white-space:nowrap}

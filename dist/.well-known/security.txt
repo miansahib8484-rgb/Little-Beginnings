@@ -1,0 +1,5 @@
+Contact: tel:+923407327059
+Contact: https://wa.me/923407327059
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: en, ur
+Canonical: https://www.littlebeginnings.pk/.well-known/security.txt

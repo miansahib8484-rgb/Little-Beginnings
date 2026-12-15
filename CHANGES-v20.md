@@ -47,3 +47,39 @@
 
 # v29
 - 'View all sale items' button (and every dark .btn-navy link button) now has white text, no underline.
+
+# v30
+- Cache-busting: css/js links carry ?v=<hash>, so after a redeploy browsers/CDN never keep showing an old app.js (this is why an old Rompers tile photo could still show).
+
+# v31 (SEO gap pages + Google Merchant fixes)
+- 12 new indexable pages: /winter-collection/ (15 products) and 11 guides (winter clothes, gift hamper Lahore, 5 pcs gift set, newborn clothes Lahore, hooded towel price, baby shawl, 5 Roman Urdu guides). Covers generated in the existing style. Sitemap now 128 URLs.
+- Offer schema: validFrom + returnMethod (ReturnByMail) added. returnFees needs the owner's decision: set returnFees in assets/js/config.js ("free", "customer" or "original").
+- Home winter panel button now links to the winter collection.
+
+# v32 (second full audit)
+- Canonical/sitemap/robots now use https://www.littlebeginnings.pk (matches the Search Console property). Change SITE.url in config.js if you make the non-www address primary.
+- Accessibility: labels for the price slider and size filter, darker category text and sale badge (WCAG contrast). axe: no serious or critical issues on the 7 key pages.
+- Listing pages reserve space for the product grid: layout shift on listings 0.62 -> 0.03.
+
+# v33 (security hardening)
+- Bootstrap and Bootstrap Icons now served from assets/vendor/ (no third-party CDN).
+- Strict CSP + HSTS + COOP + Permissions-Policy in vercel.json (generated); inline onsubmit/onload/onerror attributes replaced; two inline scripts hash-pinned automatically.
+- Cart size/colour escaped before display; /.well-known/security.txt; SECURITY.md checklist.
+
+# v34 (local SEO blueprint applied to the site)
+- Keyword fixes: new title and meta for home, Lahore delivery, hooded embroidered towels, gift sets, baby clothing, newborn essentials, sale, vests, rompers (all within 60/155 characters).
+- Removed the unsupported claim "everything we make" (the store sells brands): now "everything we sell".
+- Guides: WhatsApp help box after the first third of long articles.
+- CSP adapts automatically when a GA4 ID is added in config.js (googletagmanager and google-analytics hosts are allowed only then).
+- Not changed on purpose (needs owner data): address, hours, email, social links, same-day cut-off, reviews, brand names.
+
+# v35
+- vercel.json now redirects the other host (non-www) to https://www.littlebeginnings.pk so Google sees only one copy of every page. Fixes the Search Console report "Alternate page with proper canonical tag" (pages crawled on 10 Dec still carried the older non-www canonical).
+
+# v36
+- Google Merchant Center feed: https://www.littlebeginnings.pk/feeds/google-merchant.xml (49 products, real prices and sale prices, photos, brand only where known). Rebuilt on every production build.
+
+# v37 (owner changes)
+- Body Vest & Romper Pack Rose XL (name now says romper too); the uploaded pack photo is the first photo (the shirts pack now starts with a yellow shirt photo so the same picture is not repeated).
+- Prices: Baby Suit 3 Pcs Colour Mint / Peach / Grey Rs. 1,200 each; Baby Suit 3 Pcs Colour (3 suits in one) Rs. 3,200; Bodysuit Rose White Rs. 800. Description of the 3-suit bundle updated (mint, peach and grey).
+- "Gift under 2000" page: removed the old "white vest" wording and combinations now strictly under Rs. 2,000.

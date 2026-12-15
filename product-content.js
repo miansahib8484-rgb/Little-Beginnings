@@ -70,15 +70,12 @@ module.exports = {
     faq: [FAQ_COLOUR, ["What does jacquard mean?", "Jacquard is a woven design. The pattern is created in the weave instead of being printed or stitched on, which is why the texture is part of the fabric."], FAQ_WASH]
   },
   "baby-vest-colour": {
-    meta: "Baby Suit 3 Pcs Colour: a 3 pcs suit with cap, shirt and trouser in breathable combed cotton, sizes S, M and L. Rs. 600. Same-day delivery in Lahore after advance payment.",
-    about: [
-      "The Baby Suit 3 Pcs Colour is a 3 pcs suit: a cap, a shirt and a trouser, made of combed cotton in assorted colours. Combed cotton is smooth and breathable, so the set is comfortable against a baby's skin.",
-      "A matching set is easy to dress and easy to gift. It is a sensible item for the hospital bag and for everyday wear at home, and because babies change several times a day it makes sense to buy a few."
-    ],
-    features: ["3 pcs suit: cap, shirt and trouser", "Breathable combed cotton", "Available in S, M and L", "Assorted colours, sent as available", "Easy to layer"],
+    meta: "Baby Suit 3 Pcs Colour: three baby suits in one pack (mint, peach and grey), each with a cap, shirt and trouser in breathable combed cotton, sizes S, M and L. Rs. 3,200. Same-day delivery in Lahore after advance payment.",
+    about: ["The Baby Suit 3 Pcs Colour is three baby suits in one pack: mint, peach and grey. Each suit has a cap, a shirt and a trouser, made of combed cotton. Combed cotton is smooth and breathable, so the set is comfortable against a baby's skin.", "Because it is a pack of three, it is good value for the first weeks, when babies change often. It also makes an easy gift for a baby shower or a hospital visit."],
+    features: ["3 suits in one pack: mint, peach and grey", "Each suit: cap, shirt and trouser", "Breathable combed cotton", "Available in S, M and L", "Easy to layer"],
     suits: "A dependable everyday set for newborns and growing babies, a useful item for the hospital bag and an easy gift.",
     fit: "Available in S, M and L. If your baby is between two sizes, choose the larger one, because cotton can shrink slightly after washing and babies grow quickly. Message your baby's age and weight on WhatsApp for advice.",
-    faq: [["Which size should I choose?", "Choose by your baby's current weight and how quickly they are growing. If you are between sizes, take the larger one. You can also message your baby's age and weight on WhatsApp for advice."], ["What is in the set?", "A cap, a shirt and a trouser (3 pcs)."], FAQ_COLOUR, FAQ_WASH]
+    faq: [["Which size should I choose?", "Choose by your baby's current weight and how quickly they are growing. If you are between sizes, take the larger one. You can also message your baby's age and weight on WhatsApp for advice."], ["What is in the pack?", "Three suits (mint, peach and grey). Each suit has a cap, a shirt and a trouser."], FAQ_COLOUR, FAQ_WASH]
   },
   "baby-vest-colour-xl-xxl": {
     meta: "Baby Vest Colour XL + XXL: a Rose pack of three shirts in white, yellow and pink, in sizes S, M, L, XL and XXL. Rs. 600. Same-day Lahore delivery after advance payment.",
@@ -150,9 +147,9 @@ module.exports = {
     ]
   },
   "pack-body-vest-rose-xl-green": {
-    meta: "Body Vest Pack Rose XL: a Rose pack of three rompers worn as vests, in sizes S, M, L, XL and XXL. Rs. 800. Same-day Lahore delivery after advance payment.",
+    meta: "Body Vest & Romper Pack Rose XL: a Rose pack of three rompers worn as vests, in sizes S, M, L, XL and XXL. Rs. 800. Same-day Lahore delivery after advance payment.",
     about: [
-      "The Body Vest Pack Rose XL is a Rose pack of three rompers in soft combed cotton. They are worn as vests, undershirt style, under other clothes, so one purchase covers several days of changes.",
+      "The Body Vest & Romper Pack Rose XL is a Rose pack of three rompers in soft combed cotton. They are worn as vests, undershirt style, under other clothes, so one purchase covers several days of changes.",
       "You can choose the small sizes (S, M and L) or the big sizes (XL and XXL) when you order, so the same pack suits a newborn and a bigger baby."
     ],
     features: ["Rose pack of three rompers", "Worn as vests, undershirt style", "Small sizes S, M and L, and big sizes XL and XXL", "Soft combed cotton", "Ready to gift"],

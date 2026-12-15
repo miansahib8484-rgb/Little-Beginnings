@@ -2,7 +2,7 @@
 var SITE = {
   name: "Little Beginnings",
   tagline: "Baby Clothing & Essentials – For Your Little One",
-  url: "https://littlebeginnings.pk",
+  url: "https://www.littlebeginnings.pk",
   whatsapp: "923407327059",   // store WhatsApp: country code + number, digits only
   phone: "+923407327059", phoneDisplay: "0340 7327059", email: "",
   instagram: "",           // full profile URL, e.g. https://instagram.com/yourstore
@@ -22,6 +22,8 @@ var SITE = {
   // Format: { name: "Ayesha K.", city: "Lahore", rating: 5, title: "Very soft towel", text: "Their own words", date: "Nov 2026", verified: true }
   // Optional: product: "bath-towel-pata" (the product slug) shows a "Bought: ..." link under the review and adds the review to that product page's schema.
   // The review text can be English or Roman Urdu. Use the customer's own meaning; do not invent reviews, names or ratings.
+// Who pays the delivery of a return or exchange? "free" (we pay), "customer" (customer pays) or "original" (like the original delivery fee). Leave null until decided: it feeds the Google merchant return schema.
+returnFees: null,
 reviews: [],
   // Screenshots of REAL customer messages/reviews (with permission): put the image files in assets/images/reviews/ and list them here, e.g. ["assets/images/reviews/r1.jpg"]
   reviewShots: [],
