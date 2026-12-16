@@ -5,8 +5,8 @@ var SITE = {
   url: "https://www.littlebeginnings.pk",
   whatsapp: "923407327059",   // store WhatsApp: country code + number, digits only
   phone: "+923407327059", phoneDisplay: "0340 7327059", email: "",
-  instagram: "",           // full profile URL, e.g. https://instagram.com/yourstore
-  facebook: "", tiktok: "", // optional social links (shown in footer only when filled)
+  instagram: "https://www.instagram.com/little_beginnings_1/",           // full profile URL, e.g. https://instagram.com/yourstore
+  facebook: "https://www.facebook.com/little.beginnings.316426", tiktok: "", youtube: "https://www.youtube.com/@littlebeginnings-n5k", // optional social links (shown in footer only when filled)
   payments: ["Advance Payment"],   // no Cash on Delivery: customers pay in advance
   paymentNote: "Payment is made in advance. We share the account details on WhatsApp after you send your order, and we confirm and dispatch once the payment is received.",
   sameDayCity: "Lahore",     // same-day delivery city
@@ -17,7 +17,8 @@ var SITE = {
   address: { street: "", locality: "Lahore", region: "Punjab", postal: "" }, // fill street to output LocalBusiness address in schema
   orderWebhook: "",        // optional: URL of a Make/n8n/Zapier webhook that forwards each order automatically
   showRatings: false,      // turn on only when you have real customer ratings
-  googleReviewUrl: "",     // paste your Google Business "write a review" link to show a Review on Google button
+  googleReviewUrl: "",
+  googleBusinessUrl: "",   // your Google Business Profile link (adds it to sameAs in the schema once filled)     // paste your Google Business "write a review" link to show a Review on Google button
   // Add ONLY genuine customer reviews (with their permission). They show on the homepage after: node build.js
   // Format: { name: "Ayesha K.", city: "Lahore", rating: 5, title: "Very soft towel", text: "Their own words", date: "Nov 2026", verified: true }
   // Optional: product: "bath-towel-pata" (the product slug) shows a "Bought: ..." link under the review and adds the review to that product page's schema.

@@ -83,3 +83,19 @@
 - Body Vest & Romper Pack Rose XL (name now says romper too); the uploaded pack photo is the first photo (the shirts pack now starts with a yellow shirt photo so the same picture is not repeated).
 - Prices: Baby Suit 3 Pcs Colour Mint / Peach / Grey Rs. 1,200 each; Baby Suit 3 Pcs Colour (3 suits in one) Rs. 3,200; Bodysuit Rose White Rs. 800. Description of the 3-suit bundle updated (mint, peach and grey).
 - "Gift under 2000" page: removed the old "white vest" wording and combinations now strictly under Rs. 2,000.
+
+# v38 (SEO / AEO / GEO pass)
+- 9 new indexable pages from the keyword research, mapped to the pillars: newborn baby gift set, newborn essentials list, baby boy gift ideas, baby girl gift ideas, online baby clothes shopping checklist, cotton baby vest guide, baby vest garmi/sardi, newborn size guide, aqiqah gift ideas (guides-seo2.js, covers in assets/images/blog/). Sitemap now 137 URLs. Prices come from data.js, no invented specs.
+- Keyword variants people really type ("new born", "wrapping sheet", "bacchon ke kapde" ...) added to the "People also search for" lists of 8 matching guides.
+- plan.json: better titles/descriptions for the 9 pages; the new pages are linked from gift-sets, newborn-essentials, baby-vests, baby-clothing, winter-collection and the gift pages (the orphan page /gifts/baby-gift-under-2000/ now has inlinks).
+- Image alt text: every product photo now has alt text (was empty on ~130 images).
+- Schema: priceRange now comes from real prices (Rs. 200 - Rs. 3,200, was Rs. 500 - Rs. 1,500); empty sameAs removed (it fills when social/Google Business links are added in config.js).
+- GEO/AEO: llms.txt (facts + page list), robots.txt explicitly allows search/answer-engine bots, concise answer paragraph + Roman Urdu summary + FAQ schema on every new page.
+- config.js: new optional field googleBusinessUrl.
+
+# v38b (socials + keyword research applied)
+- Social links set in config.js: Instagram, Facebook, YouTube. They appear on every page as plain HTML (crawlable), in the JS footer (YouTube icon added), and in Organization sameAs.
+- keyword-map.json (from Little-Beginnings-All-Keywords-Local.xlsx): 32 pages get a "Related searches" list (max 12) and a meta keywords tag (max 8). Lahore, Karachi, Islamabad and Rawalpindi delivery pages also get an "Areas we deliver to" paragraph (Lahore same day, others 2 to 5 working days).
+- Left out on purpose: near-me phrases (they depend on Google Business Profile), blanket/swaddle/imported, piece counts and styles we do not sell.
+- Removed old keywords: "baby clothes brand Pakistan", "baby towels brand Lahore", "baby vest wholesale quality", "toddler vest Pakistan", "cheap baby gift ideas", and the generic "brands" phrases added in v38.
+- Titles/descriptions refreshed for home, /baby-clothing/ and /newborn-essentials/.

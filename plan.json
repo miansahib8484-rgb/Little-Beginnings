@@ -2,8 +2,8 @@
   "/": {
     "h1": "Little Beginnings - Baby Towels, Vests & Rompers",
     "kw": "baby towels and vests online Pakistan",
-    "title": "Baby Towels & Newborn Clothes Lahore | Little Beginnings",
-    "meta": "Baby towels, vests, suits and gift sets for newborns. Order on WhatsApp, same day delivery in Lahore for paid orders, delivery across Pakistan.",
+    "title": "Baby Clothes & Towels Online Pakistan | Little Beginnings",
+    "meta": "Baby clothes, towels, vests and rompers online in Pakistan. Newborn suits and gift sets, order on WhatsApp, same-day delivery in Lahore.",
     "links": [
       "/baby-towels/",
       "/baby-vests/",
@@ -250,6 +250,8 @@
     "title": "Newborn Baby Vests Online Pakistan | Little Beginnings",
     "meta": "Newborn baby vests and 3 pcs suits in combed cotton, including vest packs in S to XXL. Same day delivery in Lahore.",
     "links": [
+      "/guides/cotton-baby-vest-guide/",
+      "/guides/baby-vest-garmi-sardi/",
       "/",
       "/baby-vests/colour-vests/",
       "/baby-vests/xl-xxl-vests/",
@@ -320,9 +322,11 @@
   "/baby-clothing/": {
     "h1": "Baby Clothing",
     "kw": "baby clothing online Pakistan",
-    "title": "Newborn Baby Clothes Pakistan | Little Beginnings",
-    "meta": "Newborn baby clothes: 3 pcs suits, MBG 5 pcs suits, vests, rompers and jhabla sets in soft fabrics. Same day delivery in Lahore.",
+    "title": "Baby Clothes Online Pakistan | Little Beginnings",
+    "meta": "Baby clothes online in Pakistan: newborn vests, rompers, 3 and 5 pcs suits and jhabla sets. Pay in advance, same-day delivery in Lahore.",
     "links": [
+      "/guides/online-baby-shopping-tips-pakistan/",
+      "/guides/newborn-baby-size-chart-pakistan/",
       "/",
       "/baby-vests/",
       "/baby-rompers/",
@@ -339,14 +343,15 @@
   "/newborn-essentials/": {
     "h1": "Newborn Essentials",
     "kw": "newborn essentials Pakistan",
-    "title": "Newborn Essentials Pakistan | Little Beginnings",
-    "meta": "Newborn essentials Pakistan: towels, vests, rompers, suits, shawls and gift sets in one place. Same day delivery in Lahore.",
+    "title": "Newborn Baby Clothes Pakistan | Little Beginnings",
+    "meta": "Newborn baby clothes and essentials in Pakistan: suits, vests, rompers, shawls and towels. Order on WhatsApp, delivery across Pakistan.",
     "links": [
+      "/guides/newborn-essentials-list-pakistan/",
+      "/guides/newborn-baby-size-chart-pakistan/",
+      "/guides/online-baby-shopping-tips-pakistan/",
       "/",
       "/baby-towels/",
-      "/baby-vests/",
-      "/baby-rompers/",
-      "/guides/newborn-essentials-list-pakistan/"
+      "/baby-vests/"
     ],
     "phase": "Phase 1 (Hafta 1-2)",
     "prio": "High",
@@ -381,9 +386,12 @@
     "title": "Baby Gift Sets & Newborn Gifts Pakistan | Little Beginnings",
     "meta": "Baby gift sets for newborns: MBG gift pack, 5 pcs suits, shawls and hooded towels. Same day delivery in Lahore, advance payment on WhatsApp.",
     "links": [
+      "/gifts/baby-gift-under-2000/",
+      "/gifts/newborn-baby-gift-set-pakistan/",
+      "/gifts/baby-boy-gift-ideas/",
+      "/gifts/baby-girl-gift-ideas/",
       "/",
-      "/combo-packs/",
-      "/gifts/newborn-baby-gift-set-pakistan/"
+      "/combo-packs/"
     ],
     "phase": "Phase 1 (Hafta 1-2)",
     "prio": "High",
@@ -896,13 +904,13 @@
   "/guides/cotton-baby-vest-guide/": {
     "h1": "Cotton Baby Vest Guide",
     "kw": "cotton baby vest",
-    "title": "Cotton Baby Vest | Little Beginnings",
-    "meta": "Why cotton baby vests are a popular everyday choice, with care tips. Little Beginnings.",
+    "title": "Cotton Baby Vest Guide Pakistan | Little Beginnings",
+    "meta": "Cotton baby vest guide for Pakistan: combed cotton, neckline, fit and sizes S to XXL. How to pick a soft vest for a newborn.",
     "links": [
       "/baby-vests/",
-      "/products/baby-vest-colour/",
+      "/guides/baby-vest-size-guide/",
       "/guides/baby-vest-garmi-sardi/",
-      "/guides/baby-vest-xl-xxl-size-guide/"
+      "/guides/newborn-ko-kitne-vest-chahiye/"
     ],
     "phase": "Phase 2 (Mahina 2)",
     "prio": "High",
@@ -915,13 +923,14 @@
   "/guides/baby-vest-garmi-sardi/": {
     "h1": "Baby Vest for Summer and Winter",
     "kw": "baby vest garmi sardi mein",
-    "title": "Baby Vest Garmi Sardi mein | Little Beginnings",
-    "meta": "Baby vest garmi sardi mein - how baby vests are used across Pakistan's seasons. Little Beginnings.",
+    "title": "Baby Vest in Summer & Winter Pakistan | Little Beginnings",
+    "meta": "How to use a baby vest in garmi and sardi: thin cotton for heat, vest plus suit or shawl for cold. Simple layering tips for Pakistan.",
     "links": [
       "/baby-vests/",
-      "/products/baby-vest-colour/",
-      "/guides/baby-vest-xl-xxl-size-guide/",
-      "/guides/baby-vest-sardi-layering/"
+      "/winter-collection/",
+      "/guides/cotton-baby-vest-guide/",
+      "/seasons/newborn-winter-clothes-pakistan/",
+      "/seasons/newborn-summer-clothes-pakistan/"
     ],
     "phase": "Phase 2 (Mahina 2)",
     "prio": "High",
@@ -1137,13 +1146,14 @@
   "/guides/newborn-essentials-list-pakistan/": {
     "h1": "Newborn Baby Essentials List Pakistan",
     "kw": "newborn baby essentials list Pakistan",
-    "title": "Newborn Baby Essentials List Pakistan | Little Beginnings",
-    "meta": "Newborn baby essentials list Pakistan - a simple newborn essentials list for parents in Pakistan. Little Beginnings.",
+    "title": "Newborn Essentials List Pakistan | Little Beginnings",
+    "meta": "Newborn essentials list for Pakistan: how many vests, rompers, towels and wraps to buy, plus a going-home outfit. A simple checklist for parents.",
     "links": [
       "/newborn-essentials/",
-      "/products/baby-vest-colour/",
+      "/hospital-bag/",
       "/guides/newborn-ko-kitne-kapre-chahiye/",
-      "/guides/newborn-baby-size-chart-pakistan/"
+      "/guides/newborn-baby-size-chart-pakistan/",
+      "/baby-vests/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -1175,12 +1185,13 @@
   "/guides/newborn-baby-size-chart-pakistan/": {
     "h1": "Newborn Clothing Size Chart Pakistan",
     "kw": "newborn baby size chart Pakistan",
-    "title": "Newborn Baby Size Chart Pakistan | Little Beginnings",
-    "meta": "Newborn baby size chart Pakistan - baby clothes size chart by age and weight. Little Beginnings.",
+    "title": "Newborn Baby Clothes Size Chart Pakistan | Little Beginnings",
+    "meta": "Newborn baby clothes size guide for Pakistan: how sizes work, why brands differ and which sizes our vests and rompers come in.",
     "links": [
+      "/size-guide/",
       "/newborn-essentials/",
-      "/guides/newborn-kapre-pehli-dafa-wash/",
-      "/guides/baby-clothes-fabric-guide/"
+      "/guides/newborn-essentials-list-pakistan/",
+      "/guides/baby-vest-size-guide/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -1324,12 +1335,13 @@
   "/guides/online-baby-shopping-tips-pakistan/": {
     "h1": "Online Baby Shopping Tips Pakistan",
     "kw": "online baby shopping tips Pakistan",
-    "title": "Online Baby Shopping Tips Pakistan | Little Beginnings",
-    "meta": "Online baby shopping tips Pakistan - tips for buying baby items online in Pakistan with confidence. Little Beginnings.",
+    "title": "Online Baby Clothes Shopping Pakistan | Little Beginnings",
+    "meta": "Buying baby clothes online in Pakistan? Check fabric, size, return rules, payment and delivery first. A simple checklist from Little Beginnings.",
     "links": [
       "/newborn-essentials/",
-      "/products/baby-vest-colour/",
-      "/guides/whatsapp-cod-order-guide/",
+      "/size-guide/",
+      "/returns-exchange/",
+      "/shipping-delivery/",
       "/guides/newborn-essentials-list-pakistan/"
     ],
     "phase": "Phase 4 (Mahina 4)",
@@ -1854,9 +1866,10 @@
     "title": "Baby Shower Gift Pakistan | Little Beginnings",
     "meta": "Baby shower gift Pakistan - baby shower gift ideas in Rs. with soft towels, vests and rompers. Little Beginnings.",
     "links": [
+      "/gifts/aqiqah-gift-ideas/",
+      "/gifts/newborn-baby-gift-set-pakistan/",
       "/gift-sets/",
       "/products/bath-towel-pata/",
-      "/gifts/newborn-baby-gift-set-pakistan/",
       "/gifts/newborn-gift-for-sister/"
     ],
     "phase": "Phase 3 (Mahina 3)",
@@ -1871,12 +1884,13 @@
     "h1": "Newborn Baby Gift Set",
     "kw": "newborn baby gift set Pakistan",
     "title": "Newborn Baby Gift Set Pakistan | Little Beginnings",
-    "meta": "Newborn baby gift set Pakistan - newborn gift sets with towels, vests and rompers, delivered across Pakistan. Little Beginnings.",
+    "meta": "Newborn baby gift sets in Pakistan: 5 pcs gift pack, jhabla set, shawl and towel with real prices. Pay in advance, same-day delivery in Lahore.",
     "links": [
       "/gift-sets/",
-      "/products/bath-towel-multi-light/",
-      "/gifts/newborn-gift-for-sister/",
-      "/gifts/newborn-gift-for-bhabhi/"
+      "/gifts/baby-gift-under-2000/",
+      "/gifts/baby-boy-gift-ideas/",
+      "/gifts/baby-girl-gift-ideas/",
+      "/gifts/newborn-gift-hamper-lahore/"
     ],
     "phase": "Phase 3 (Mahina 3)",
     "prio": "Medium",
@@ -1928,12 +1942,12 @@
     "h1": "Baby Boy Gift Ideas",
     "kw": "baby boy gift ideas Pakistan",
     "title": "Baby Boy Gift Ideas Pakistan | Little Beginnings",
-    "meta": "Baby boy gift ideas Pakistan - gift ideas for a newborn boy with soft cotton essentials. Little Beginnings.",
+    "meta": "Baby boy gift ideas in Pakistan: blue and mint suits, cars shawl, towels and vests with prices. Same-day delivery in Lahore for paid orders.",
     "links": [
       "/gift-sets/",
-      "/products/bath-towel-multi-light/",
       "/gifts/baby-girl-gift-ideas/",
-      "/gifts/baby-gift-under-2000/"
+      "/gifts/baby-gift-under-2000/",
+      "/gifts/newborn-baby-gift-set-pakistan/"
     ],
     "phase": "Phase 3 (Mahina 3)",
     "prio": "Medium",
@@ -1947,10 +1961,10 @@
     "h1": "Baby Girl Gift Ideas",
     "kw": "baby girl gift ideas Pakistan",
     "title": "Baby Girl Gift Ideas Pakistan | Little Beginnings",
-    "meta": "Baby girl gift ideas Pakistan - gift ideas for a newborn girl with soft cotton essentials. Little Beginnings.",
+    "meta": "Baby girl gift ideas in Pakistan: pink bear shawl, pink jhabla set, rose karhai towel and more with prices. Same-day delivery in Lahore.",
     "links": [
       "/gift-sets/",
-      "/products/baby-vest-colour/",
+      "/gifts/baby-boy-gift-ideas/",
       "/gifts/baby-gift-under-2000/",
       "/gifts/aqiqah-gift-ideas/"
     ],
@@ -1968,6 +1982,7 @@
     "title": "Baby Gift Under 2000 Pakistan | Little Beginnings",
     "meta": "Baby gift under 2000 Pakistan - baby gift ideas under Rs. 2,000 that parents actually use. Little Beginnings.",
     "links": [
+      "/gifts/newborn-baby-gift-set-pakistan/",
       "/gift-sets/",
       "/products/bath-towel-pata/",
       "/gifts/aqiqah-gift-ideas/",
@@ -1984,13 +1999,13 @@
   "/gifts/aqiqah-gift-ideas/": {
     "h1": "Aqiqah Gift Ideas",
     "kw": "aqiqah gift ideas baby",
-    "title": "Aqiqah Gift Ideas Baby | Little Beginnings",
-    "meta": "Aqiqah gift ideas baby - simple, useful gift ideas for a baby's aqiqah. Little Beginnings.",
+    "title": "Aqiqah Gift Ideas for Baby Pakistan | Little Beginnings",
+    "meta": "Aqiqah gift ideas for a newborn in Pakistan: soft shawl, hooded towel, jhabla set and gift pack with prices. Same-day delivery in Lahore.",
     "links": [
       "/gift-sets/",
-      "/products/bath-towel-multi-light/",
       "/gifts/baby-shower-gift-pakistan/",
-      "/gifts/newborn-baby-gift-set-pakistan/"
+      "/gifts/newborn-baby-gift-set-pakistan/",
+      "/gifts/baby-girl-gift-ideas/"
     ],
     "phase": "Phase 3 (Mahina 3)",
     "prio": "Medium",
@@ -2370,6 +2385,7 @@
     "title": "Baby Clothes & Towels Delivery Lahore | Little Beginnings",
     "meta": "Baby clothes, towels and gift sets delivered in Lahore the same day after payment is confirmed. See charges and areas, delivery across Pakistan.",
     "links": [
+      "/guides/baby-clothes-delivery-lahore/",
       "/delivery/punjab/",
       "/delivery/punjab/lahore/dha/",
       "/delivery/punjab/lahore/bahria-town/",
@@ -3223,6 +3239,7 @@
     "title": "Baby Winter Collection Pakistan | Little Beginnings",
     "meta": "Baby winter collection Pakistan: soft shawls, jhabla sets, MBG suits and a gift pack for the cooler weeks. Same-day delivery in Lahore.",
     "links": [
+      "/guides/baby-vest-garmi-sardi/",
       "/",
       "/guides/baby-shawl-wrapping-sheet-pakistan/",
       "/seasons/newborn-winter-clothes-pakistan/"
@@ -3277,6 +3294,7 @@
     "title": "Newborn Baby Clothes Lahore | Little Beginnings",
     "meta": "Newborn baby clothes in Lahore: what to buy, sizes and same-day delivery in DHA, Gulberg and Model Town.",
     "links": [
+      "/guides/baby-clothes-delivery-lahore/",
       "/baby-clothing/",
       "/hospital-bag/newborn-hospital-bag-checklist-pakistan/",
       "/delivery/punjab/lahore/dha/"
@@ -3414,5 +3432,25 @@
     "anchors": "newborn baby gift kya dein | Newborn Baby Gift Kya Dein",
     "faq": "",
     "alt": "newborn baby gift kya dein - Little Beginnings"
+  },
+  "/guides/baby-clothes-delivery-lahore/": {
+    "title": "Baby Clothes Delivery in Lahore | Little Beginnings",
+    "meta": "Baby clothes delivery in Lahore: same-day for paid orders in DHA, Gulberg, Model Town, Bahria Town and Cantt. Rs. 200 delivery, 7-day exchange.",
+    "kw": "baby clothes delivery lahore",
+    "h1": "Baby Clothes Delivery in Lahore",
+    "links": [
+      "/same-day-delivery/",
+      "/delivery/punjab/lahore/",
+      "/guides/newborn-baby-clothes-lahore/",
+      "/gifts/newborn-baby-gift-set-pakistan/",
+      "/guides/newborn-essentials-list-pakistan/"
+    ],
+    "type": "guide",
+    "phase": 1,
+    "prio": "High",
+    "words": 1000,
+    "anchors": "baby clothes delivery lahore | Baby Clothes Delivery in Lahore",
+    "faq": "baby clothes delivery lahore - sab se aam sawal kya hain? | Lahore mein delivery kitne din mein hoti hai?",
+    "alt": "baby clothes delivery lahore - Little Beginnings"
   }
 }

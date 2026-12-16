@@ -211,3 +211,21 @@ a.btn.btn-navy,a.btn.btn-navy:hover,a.btn.btn-navy:focus{color:#fff!important;te
 .cta-box{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.5rem;flex-wrap:wrap;margin:1.8rem 0;padding:1.1rem 1.3rem;border:1px solid var(--card-line);border-radius:20px;background:linear-gradient(135deg,#FFF9E8,#FDF3EF)}
 .cta-box div{display:flex;flex-direction:column;gap:.15rem;min-width:220px;flex:1}.cta-box b{font-family:var(--display);font-weight:500;font-size:1.15rem;color:var(--plum)}.cta-box span{color:#5E4F57;font-size:.94rem}
 .cta-box .btn{white-space:nowrap}
+
+/* v38c: premium reviews section */
+.rev-prem{background:radial-gradient(700px 320px at 85% 0,rgba(217,168,78,.22),transparent 70%),radial-gradient(600px 300px at 0 100%,rgba(74,47,68,.55),transparent 70%),linear-gradient(165deg,#221820,#2E2227 55%,#3B2736);color:#fff;position:relative}
+.rev-prem .sec-c h2{color:#fff}.rev-prem .sec-c p{color:rgba(255,255,255,.78)}
+.rev-prem .sec-c h2::before{content:"Parent reviews";display:block;font:600 .74rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#D9A84E;margin-bottom:.8rem}
+.rev-prem .rev-sum{display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap;margin:0 auto 1.6rem;padding:.7rem 1.3rem;width:fit-content;max-width:100%;border:1px solid rgba(217,168,78,.45);border-radius:999px;background:rgba(255,255,255,.06)}
+.rev-prem .rev-sum b{font-size:1.7rem;line-height:1;color:#fff;font-family:"Playfair Display",Georgia,serif}.rev-prem .rev-sum span{color:rgba(255,255,255,.78);font-size:.9rem}
+.rev-prem .rv-stars{color:#D9A84E}
+.rev-prem .rev-card{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.04))!important;border:1px solid rgba(217,168,78,.35)!important;color:#fff;box-shadow:0 24px 50px -30px rgba(0,0,0,.7);backdrop-filter:blur(4px)}
+.rev-prem .rev-card h3{color:#fff!important}.rev-prem .rev-card blockquote{color:rgba(255,255,255,.88)!important;font-size:1rem;line-height:1.7}
+.rev-prem .rev-card figcaption{color:rgba(255,255,255,.85)}.rev-prem .rev-card figcaption b{color:#fff}
+.rev-prem .rev-q{color:#D9A84E;opacity:.55}.rev-prem .rev-ok{color:#9ADBB5}.rev-prem .rev-prod{color:#E8C27A}
+.rev-av{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D9A84E,#F0D79A);color:#2E2227;font-weight:700;font-size:.9rem;margin-right:.35rem}
+.rev-prem .trust-card{background:rgba(255,255,255,.06)!important;border:1px solid rgba(217,168,78,.28)!important;color:#fff}
+.rev-prem .trust-card h3{color:#fff!important}.rev-prem .trust-card p{color:rgba(255,255,255,.78)!important}.rev-prem .tc-ic{background:rgba(217,168,78,.18)!important;color:#D9A84E!important}
+.rev-prem .rev-note{text-align:center;margin:0 auto 1.4rem;color:rgba(255,255,255,.85);font-size:.95rem}.rev-prem .rev-note i{color:#D9A84E;margin-right:.35rem}
+.rev-prem .rev-cta{border:1px solid rgba(217,168,78,.4);background:radial-gradient(500px 220px at 90% 0,rgba(217,168,78,.3),transparent 70%),linear-gradient(115deg,#1B1318,#2A1E27)}
+.rev-prem .rev-shots a{border-color:rgba(217,168,78,.4)}

@@ -610,4 +610,18 @@ const EXTRA = [
     faq: [["Sab se aasan gift kya hai?", "5 Pcs Gift Pack ya shawl, kyun ke size ka masla nahi."], ["Hospital mein gift bhej sakte hain?", "Hospital ka naam aur details WhatsApp par bhejein, aur hospital ke rules ka dhyan rakhein."], ["Gift mein note likh sakte hain?", "WhatsApp par bata dein."], ["Delivery kitne din mein?", "Lahore mein usi din, baqi shehron mein 2 se 5 din."]]
   }
 ];
-module.exports = { META, EXTRA };
+// v38: extra search phrases (spelling variants people really type) added to the "People also search for" list of the matching guides.
+const KWADD = {
+  "baby-shawl-wrapping-sheet-pakistan": ["wrapping sheet for newborn", "newborn wrapping sheets", "blanket for new born", "wrapping blankets"],
+  "newborn-baby-clothes-lahore": ["new born baby clothes", "newborn outfit set", "newborn clothes set", "newborn dress", "infant sets"],
+  "newborn-winter-clothes-pakistan": ["newborn warm clothes", "newborn winter gear", "infant warm clothes"],
+  "baby-romper-kaise-chunein": ["romper for new born", "rompers for newborn", "baby romper Pakistan"],
+  "newborn-ko-kitne-towel-chahiye": ["new born towels", "baby towels for newborn"],
+  "nawzaida-bache-ke-kapre": ["bacchon ke kapde", "bacho ke kapde", "bachon ke kapde online"],
+  "newborn-gift-set-5-pcs-pakistan": ["newborn gift sets", "new born gift set", "new baby gift"],
+  "newborn-essentials-list-pakistan": ["newborn accessories", "new born accessories", "infant products", "new born baby clothes"],
+  "online-baby-shopping-tips-pakistan": ["online baby shop pakistan", "baby clothes online pakistan"],
+};
+const ALL = EXTRA.concat(require("./guides-seo2.js"));
+ALL.forEach((x) => { if (KWADD[x.slug]) x.kws = [...new Set([...(x.kws || []), ...KWADD[x.slug]])]; });
+module.exports = { META, EXTRA: ALL, KWADD };
