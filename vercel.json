@@ -396,6 +396,11 @@
       "permanent": true
     },
     {
+      "source": "/blog-newborn-starter-set-pakistan.html",
+      "destination": "/gifts/newborn-starter-set-pakistan/",
+      "permanent": true
+    },
+    {
       "source": "/blog-newborn-ke-liye-pehli-shopping-list.html",
       "destination": "/urdu/newborn-ke-liye-pehli-shopping-list/",
       "permanent": true

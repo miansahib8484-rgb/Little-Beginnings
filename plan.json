@@ -346,12 +346,12 @@
     "title": "Newborn Baby Clothes Pakistan | Little Beginnings",
     "meta": "Newborn baby clothes and essentials in Pakistan: suits, vests, rompers, shawls and towels. Order on WhatsApp, delivery across Pakistan.",
     "links": [
+      "/gifts/newborn-starter-set-pakistan/",
       "/guides/newborn-essentials-list-pakistan/",
       "/guides/newborn-baby-size-chart-pakistan/",
       "/guides/online-baby-shopping-tips-pakistan/",
       "/",
-      "/baby-towels/",
-      "/baby-vests/"
+      "/baby-towels/"
     ],
     "phase": "Phase 1 (Hafta 1-2)",
     "prio": "High",
@@ -386,12 +386,12 @@
     "title": "Baby Gift Sets & Newborn Gifts Pakistan | Little Beginnings",
     "meta": "Baby gift sets for newborns: MBG gift pack, 5 pcs suits, shawls and hooded towels. Same day delivery in Lahore, advance payment on WhatsApp.",
     "links": [
+      "/gifts/newborn-starter-set-pakistan/",
       "/gifts/baby-gift-under-2000/",
       "/gifts/newborn-baby-gift-set-pakistan/",
       "/gifts/baby-boy-gift-ideas/",
       "/gifts/baby-girl-gift-ideas/",
-      "/",
-      "/combo-packs/"
+      "/"
     ],
     "phase": "Phase 1 (Hafta 1-2)",
     "prio": "High",
@@ -1886,6 +1886,7 @@
     "title": "Newborn Baby Gift Set Pakistan | Little Beginnings",
     "meta": "Newborn baby gift sets in Pakistan: 5 pcs gift pack, jhabla set, shawl and towel with real prices. Pay in advance, same-day delivery in Lahore.",
     "links": [
+      "/gifts/newborn-starter-set-pakistan/",
       "/gift-sets/",
       "/gifts/baby-gift-under-2000/",
       "/gifts/baby-boy-gift-ideas/",
@@ -3364,8 +3365,8 @@
   "/guides/baby-shawl-wrapping-sheet-pakistan/": {
     "h1": "Baby Shawl and Wrapping Sheet in Pakistan",
     "kw": "baby shawl Pakistan",
-    "title": "Baby Shawl Pakistan | Little Beginnings",
-    "meta": "Baby shawl and wrapping sheet in Pakistan: how to choose, and our soft karhai shawls in bear, rabbit and cars designs.",
+    "title": "Baby Wrapping Sheet & Shawl Pakistan | Little Beginnings",
+    "meta": "Baby wrapping sheet or shawl? How to choose a soft hooded shawl for a newborn in Pakistan, with prices from Rs. 999 and same-day delivery in Lahore.",
     "links": [
       "/winter-collection/",
       "/products/super-soft-shawl-karhai/",
@@ -3488,5 +3489,22 @@
     "anchors": "baby clothes delivery lahore | Baby Clothes Delivery in Lahore",
     "faq": "baby clothes delivery lahore - sab se aam sawal kya hain? | Lahore mein delivery kitne din mein hoti hai?",
     "alt": "baby clothes delivery lahore - Little Beginnings"
+  },
+  "/gifts/newborn-starter-set-pakistan/": {
+    "title": "Newborn Starter Set Pakistan | Little Beginnings",
+    "meta": "Newborn starter set in Pakistan: four ready combinations of suit, vests, hooded towel and shawl with exact prices. Same-day delivery in Lahore.",
+    "kw": "newborn starter set",
+    "h1": "Newborn Starter Set in Pakistan",
+    "links": [
+      "/gift-sets/",
+      "/newborn-essentials/",
+      "/gifts/newborn-baby-gift-set-pakistan/",
+      "/guides/newborn-essentials-list-pakistan/",
+      "/gifts/baby-gift-under-2000/"
+    ],
+    "type": "gift",
+    "phase": 1,
+    "prio": "High",
+    "words": 700
   }
 }

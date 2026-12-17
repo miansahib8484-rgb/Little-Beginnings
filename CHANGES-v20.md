@@ -111,3 +111,8 @@
 - Every product page has a "Price and pairing" paragraph built from real data: sale saving, how the other colours are priced, and one pairing with a real second product and the combined price.
 - Removed repeated blocks from product pages (duplicate delivery section, generic care list, "It comes in..." paragraph) and hid paragraphs shared by 5 or more products. Unique text on product pages went from 28% to 58%.
 - Restored keywords that are sellable (pack of 3 vests/rompers, wash cloth, long sleeve, white vest), which v38b had removed by mistake.
+
+# v41 (competitor gaps)
+- New page /gifts/newborn-starter-set-pakistan/: four starter combinations built from real items (Rs. 2,500 to Rs. 3,200), linked from gift-sets, newborn-essentials and gift pages.
+- /guides/baby-shawl-wrapping-sheet-pakistan/ retitled "Baby Wrapping Sheet & Shawl Pakistan" (competitors use "wrapping sheet" as a category name).
+- Competitor workbook: Competitor-Gaps-Verified.xlsx. No competitor names or prices are published on the site.

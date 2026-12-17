@@ -214,4 +214,29 @@ module.exports = [
   ref: ["NHS: how to dress a newborn baby", "https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/how-to-dress-a-newborn/"],
   faq: require("./local-lahore-faq.json")
 },
+{
+  slug: "newborn-starter-set-pakistan", path: "/gifts/newborn-starter-set-pakistan/", icon: "bi-box2-heart", cat: "Gift ideas",
+  title: "Newborn Starter Set Pakistan", h1: "Newborn Starter Set in Pakistan: Four Ready Combinations",
+  desc: "Newborn starter set in Pakistan, built from real items: suit, vests, hooded towel and shawl with exact prices for each combination. Same-day delivery in Lahore.",
+  ur: "Starter set ka matlab hai pehle hafton ke liye zaroori kapre aur towel ek saath. Hum bare dabbe ke bajaye alag alag items se set banate hain, aur har combination ki asli price neeche likhi hai.",
+  products: ["gift-pack-5pc-mbg", "baby-suit-mint-prince", "pack-body-vest-rose-orange", "baby-towel-embroidery-green"],
+  kws: ["newborn starter set", "baby starter set pakistan", "newborn starter set price in pakistan", "newborn gift set", "starter set for newborn baby"],
+  takeaways: ["A starter set is the clothes and bath items a baby needs in the first weeks.", "We build sets from separate items, not one big box, so you pick colours and sizes.", `The four combinations below cost ${money(pr("baby-vest-colour-mint") + pr("pack-body-vest-rose-orange") + pr("baby-towel-embroidery"))} to ${money(pr("baby-suit-yellow-striped") + pr("pack-body-vest-rose-xl-green") + pr("baby-towel-karhai"))}.`, "Lahore orders that are paid and confirmed are delivered the same day."],
+  body: [
+    P("A newborn starter set is a group of the first clothes and bath items a baby needs at home: something to wear, something to layer under it, and something to dry and wrap the baby in. Some shops sell one large box with 7 to 12 pieces. We do it differently, with separate items you choose, so the colours and sizes are yours."),
+    H("Combination 1: the everyday basics"),
+    P(`Baby Suit 3 Pcs in mint (${money(pr("baby-vest-colour-mint"))}) + Body Vest Pack Rose (${money(pr("pack-body-vest-rose-orange"))}, three vests) + Hooded Baby Towel Embroidery (${money(pr("baby-towel-embroidery"))}). Total ${money(pr("baby-vest-colour-mint") + pr("pack-body-vest-rose-orange") + pr("baby-towel-embroidery"))}. Cap, shirt and trouser, three vests and a towel.`),
+    H("Combination 2: gift-ready"),
+    P(`5 Pcs Gift Pack (${money(pr("gift-pack-5pc-mbg"))}: jacket, hat, bib, pants and blanket) + Super Soft Shawl Karhai (${money(pr("super-soft-shawl-karhai"))}) + Hooded Baby Towel Embroidery (${money(pr("baby-towel-embroidery"))}). Total ${money(pr("gift-pack-5pc-mbg") + pr("super-soft-shawl-karhai") + pr("baby-towel-embroidery"))}.`),
+    H("Combination 3: winter"),
+    P(`3 Pcs Plain Karhai Jhabla (${money(pr("jhabla-3pcs-plain-karhai"))}) + Super Soft Hooded Wrap (${money(pr("super-soft-chic"))}) + Body Vest Pack Rose (${money(pr("pack-body-vest-rose-orange"))}). Total ${money(pr("jhabla-3pcs-plain-karhai") + pr("super-soft-chic") + pr("pack-body-vest-rose-orange"))}. The vest is the base layer; the jhabla set and hooded wrap go over it.`),
+    H("Combination 4: the full outfit"),
+    P(`Baby Suit 5 Pcs MBG (${money(pr("baby-suit-yellow-striped"))}) + Body Vest & Romper Pack Rose XL (${money(pr("pack-body-vest-rose-xl-green"))}, three rompers) + Baby Towel Karhai (${money(pr("baby-towel-karhai"))}). Total ${money(pr("baby-suit-yellow-striped") + pr("pack-body-vest-rose-xl-green") + pr("baby-towel-karhai"))}.`),
+    H("How to choose"),
+    UL(["Pick the larger size when the baby is between sizes, and keep the tags until the fit is certain.", "Towels, shawls and gift packs are one size.", "Tell us your list on WhatsApp and we confirm sizes and colours before you pay.", "Prices are the current listed prices and can change; we confirm on WhatsApp."]),
+    H("Order and delivery"),
+    P(`${PAY} Delivery is Rs. 200 under Rs. 5,000. For a gift, send the receiver's name, phone number and address and we confirm with you first.`)
+  ],
+  faq: [["What is a newborn starter set?", "A group of the first clothes and bath items a newborn needs: a suit or romper, vests, a towel and often a shawl."], ["What is in your starter sets?", "We build them from separate items. The four combinations on this page use a suit or jhabla set, vests or rompers, a hooded towel and a shawl or wrap."], ["How much does a newborn starter set cost?", `The combinations above start at ${money(pr("baby-vest-colour-mint") + pr("pack-body-vest-rose-orange") + pr("baby-towel-embroidery"))}.`], ["Can I change the items?", "Yes. Send us your list on WhatsApp and we put the set together with you."], ["Is there Cash on Delivery?", "No. Payment is made in advance."]]
+},
 ];
