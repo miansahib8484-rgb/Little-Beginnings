@@ -622,6 +622,6 @@ const KWADD = {
   "newborn-essentials-list-pakistan": ["newborn accessories", "new born accessories", "infant products", "new born baby clothes"],
   "online-baby-shopping-tips-pakistan": ["online baby shop pakistan", "baby clothes online pakistan"],
 };
-const ALL = EXTRA.concat(require("./guides-seo2.js"));
+const ALL = EXTRA.concat(require("./guides-seo2.js"), require("./guides-urdu.js"));
 ALL.forEach((x) => { if (KWADD[x.slug]) x.kws = [...new Set([...(x.kws || []), ...KWADD[x.slug]])]; });
 module.exports = { META, EXTRA: ALL, KWADD };

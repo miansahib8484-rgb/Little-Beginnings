@@ -2090,11 +2090,14 @@
     "h1": "Newborn ke liye Pehli Shopping List",
     "kw": "newborn ke liye pehli shopping list",
     "title": "Newborn ke liye Pehli Shopping List | Little Beginnings",
-    "meta": "Newborn ke liye Pehli Shopping List: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Newborn ke liye pehli shopping list: vests, rompers, towels, shawl aur ghar wapsi ka outfit. Kitne kitne lene hain, Pakistan ke hisaab se saaf list.",
     "links": [
+      "/urdu/bachon-ke-kapre-lahore/",
       "/newborn-essentials/",
-      "/guides/newborn-essentials-list-pakistan/",
-      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/"
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/urdu/hospital-bag-mein-baby-ka-saman/",
+      "/guides/newborn-essentials-list-pakistan/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2107,12 +2110,15 @@
   "/urdu/bachon-ka-towel-kaisa-ho/": {
     "h1": "Bachon ka Towel Kaisa Ho",
     "kw": "bachon ka towel kaisa ho",
-    "title": "Bachon ka Towel Kaisa ho | Little Beginnings",
-    "meta": "Bachon ka Towel Kaisa Ho: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "title": "Bachon ka Towel Kaisa Ho | Little Beginnings",
+    "meta": "Bachon ka towel kaisa ho: naram cotton, hood, achi sokhne ki salahiyat aur sahi size. Hooded towels ki prices aur khareedne se pehle tips.",
     "links": [
-      "/baby-towels/",
-      "/guides/baby-towel-kaise-wash-karein/",
-      "/urdu/baby-towel-ka-sahi-istemal/"
+      "/urdu/bachon-ke-kapre-lahore/",
+      "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/baby-towels/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2126,11 +2132,14 @@
     "h1": "Baby Vest Kaisi Leni Chahiye",
     "kw": "baby vest kaisi leni chahiye",
     "title": "Baby Vest Kaisi Leni Chahiye | Little Beginnings",
-    "meta": "Baby Vest Kaisi Leni Chahiye: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Baby vest kaisi leni chahiye: naram cotton, halka neckline, flat seams aur sahi size. Hamare vests S se XXL aur prices.",
     "links": [
-      "/baby-vests/",
-      "/guides/baby-vest-size-guide/",
-      "/urdu/sardi-mein-bachon-ke-kapre/"
+      "/urdu/bachon-ke-kapre-lahore/",
+      "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/baby-vests/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2143,12 +2152,15 @@
   "/urdu/naye-baby-ke-kapre-kaise-dhoyen/": {
     "h1": "Naye Baby ke Kapre Kaise Dhoyen",
     "kw": "naye baby ke kapre kaise dhoyen",
-    "title": "Naye Baby ke Kapre kaise Dhoyen | Little Beginnings",
-    "meta": "Naye Baby ke Kapre Kaise Dhoyen: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "title": "Naye Baby ke Kapre Kaise Dhoyen | Little Beginnings",
+    "meta": "Naye baby ke kapre pehni se pehle kaise dhoyen: halka detergent, bleach se parhez, rang alag aur achi tarah sukhana. Asaan Roman Urdu guide.",
     "links": [
+      "/urdu/bachon-ke-kapre-lahore/",
       "/newborn-essentials/",
-      "/guides/newborn-ko-kitne-kapre-chahiye/",
-      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/"
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/urdu/hospital-bag-mein-baby-ka-saman/",
+      "/guides/newborn-ko-kitne-kapre-chahiye/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2161,12 +2173,15 @@
   "/urdu/baby-ke-kapron-ka-size-kaise-chunein/": {
     "h1": "Baby ke Kapron ka Size Kaise Chunein",
     "kw": "baby ke kapron ka size kaise chunein",
-    "title": "Baby ke Kapron ka Size kaise Chunein | Little Beginnings",
-    "meta": "Baby ke Kapron ka Size Kaise Chunein: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "title": "Baby ke Kapron ka Size Kaise Chunein | Little Beginnings",
+    "meta": "Baby ke kapron ka size kaise chunein: label, umar aur wazan dekhein, do sizes ke darmiyan bara size lein. Hamare vests aur rompers ke sizes bhi.",
     "links": [
+      "/urdu/bachon-ke-kapre-lahore/",
       "/newborn-essentials/",
-      "/guides/newborn-baby-size-chart-pakistan/",
-      "/urdu/bachon-ke-kapre-kitne-chahiye/"
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/hospital-bag-mein-baby-ka-saman/",
+      "/guides/newborn-baby-size-chart-pakistan/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2180,9 +2195,13 @@
     "h1": "Hospital Bag mein Baby ka Saman",
     "kw": "hospital bag mein baby ka saman",
     "title": "Hospital Bag mein Baby ka Saman | Little Beginnings",
-    "meta": "Hospital Bag mein Baby ka Saman: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Hospital bag mein baby ka saman: vests, rompers, suit, towel, shawl aur going-home outfit. Pehle hospital ki list dekhein, phir ye checklist.",
     "links": [
+      "/urdu/bachon-ke-kapre-lahore/",
       "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
       "/guides/newborn-essentials-list-pakistan/"
     ],
     "phase": "Phase 4 (Mahina 4)",
@@ -2197,10 +2216,14 @@
     "h1": "Garmi mein Bachon ke Kapre",
     "kw": "garmi mein bachon ke kapre",
     "title": "Garmi mein Bachon ke Kapre | Little Beginnings",
-    "meta": "Garmi mein Bachon ke Kapre: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Garmi mein newborn aur bachon ke kapre: halka cotton, ek layer, pasina aaye to badlein. NHS ki rehnumai ke mutabiq asaan Roman Urdu tips.",
     "links": [
-      "/baby-rompers/",
-      "/guides/baby-romper-size-guide/"
+      "/urdu/bachon-ke-kapre-lahore/",
+      "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/baby-rompers/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2214,11 +2237,14 @@
     "h1": "Sardi mein Bachon ke Kapre",
     "kw": "sardi mein bachon ke kapre",
     "title": "Sardi mein Bachon ke Kapre | Little Beginnings",
-    "meta": "Sardi mein Bachon ke Kapre: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Sardi mein newborn ke kapre: vest ke upar suit ya jhabla, bahar shawl, andar aa kar extra layers utarein. NHS rule of thumb ke saath Roman Urdu guide.",
     "links": [
-      "/baby-vests/",
-      "/guides/newborn-ko-kitne-vest-chahiye/",
-      "/urdu/baby-vest-kaisi-leni-chahiye/"
+      "/urdu/bachon-ke-kapre-lahore/",
+      "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/baby-vests/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2232,11 +2258,14 @@
     "h1": "Baby Towel ka Sahi Istemal",
     "kw": "baby towel ka sahi istemal",
     "title": "Baby Towel ka Sahi Istemal | Little Beginnings",
-    "meta": "Baby Towel ka Sahi Istemal: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Baby towel ka sahi istemal: hooded towel mein lapetna, halke haath se thapthapa kar sukhana, folds saaf rakhna aur towel dhone ke asaan tips.",
     "links": [
-      "/baby-towels/",
-      "/guides/baby-towel-size-chart/",
-      "/urdu/bachon-ka-towel-kaisa-ho/"
+      "/urdu/bachon-ke-kapre-lahore/",
+      "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/baby-towels/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2249,11 +2278,15 @@
   "/urdu/baby-gift-kya-dein/": {
     "h1": "Baby Gift Mein Kya Dein",
     "kw": "baby gift mein kya dein",
-    "title": "Baby Gift mein kya Dein | Little Beginnings",
-    "meta": "Baby Gift Mein Kya Dein: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "title": "Baby Gift mein Kya Dein | Little Beginnings",
+    "meta": "Newborn baby gift mein kya dein: shawl, hooded towel, jhabla set ya gift pack. Prices aur aasan tips, Lahore mein same day delivery paid orders par.",
     "links": [
-      "/gift-sets/",
-      "/guides/newborn-essentials-list-pakistan/"
+      "/urdu/bachon-ke-kapre-lahore/",
+      "/newborn-essentials/",
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/gift-sets/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",
@@ -2267,11 +2300,14 @@
     "h1": "Bachon ke Kapre Kitne Chahiye",
     "kw": "bachon ke kapre kitne chahiye",
     "title": "Bachon ke Kapre Kitne Chahiye | Little Beginnings",
-    "meta": "Bachon ke Kapre Kitne Chahiye: asaan zubaan mein poori maloomat aur tips. Little Beginnings.",
+    "meta": "Newborn ko kitne kapre chahiye? Pehle mahine ke liye vests, rompers, suits aur towels ki asaan tadaad, aur kab agla size lena chahiye.",
     "links": [
+      "/urdu/bachon-ke-kapre-lahore/",
       "/newborn-essentials/",
-      "/guides/newborn-kapre-pehli-dafa-wash/",
-      "/urdu/newborn-ke-liye-pehli-shopping-list/"
+      "/urdu/newborn-ke-liye-pehli-shopping-list/",
+      "/urdu/naye-baby-ke-kapre-kaise-dhoyen/",
+      "/urdu/baby-ke-kapron-ka-size-kaise-chunein/",
+      "/guides/newborn-kapre-pehli-dafa-wash/"
     ],
     "phase": "Phase 4 (Mahina 4)",
     "prio": "Medium",

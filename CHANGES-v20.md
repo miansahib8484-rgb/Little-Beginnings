@@ -99,3 +99,15 @@
 - Left out on purpose: near-me phrases (they depend on Google Business Profile), blanket/swaddle/imported, piece counts and styles we do not sell.
 - Removed old keywords: "baby clothes brand Pakistan", "baby towels brand Lahore", "baby vest wholesale quality", "toddler vest Pakistan", "cheap baby gift ideas", and the generic "brands" phrases added in v38.
 - Titles/descriptions refreshed for home, /baby-clothing/ and /newborn-essentials/.
+
+# v39 (long-tail + Roman Urdu + lastmod)
+- 11 Roman Urdu pages (/urdu/...): pehli shopping list, kapre kaise dhoyen, size kaise chunein, hospital bag, garmi, sardi, towel istemal, towel kaisa ho, vest kaisi leni, gift kya dein, kapre kitne chahiye. lang ur-Latn-PK, FAQ schema, covers in assets/images/blog/. Garmi and sardi pages follow the NHS page.
+- Article pages now support x.lang (hreflang follows it).
+- Sitemap lastmod is now real: lastmod.json keeps the date until a page's content changes. Keep lastmod.json in the repo.
+- Keyword map: removed phrases for things not sold (eid dress, fleece, pack of 3, wash cloth, etc.).
+
+# v40 (unique product content)
+- product-unique.js: a choosing tip, an occasion note and one product-specific FAQ for all 49 products, plus full page content for the 8 products that only had a one-line fallback (3 Baby Suit 3 Pcs colours, 5 embroidered towel colours).
+- Every product page has a "Price and pairing" paragraph built from real data: sale saving, how the other colours are priced, and one pairing with a real second product and the combined price.
+- Removed repeated blocks from product pages (duplicate delivery section, generic care list, "It comes in..." paragraph) and hid paragraphs shared by 5 or more products. Unique text on product pages went from 28% to 58%.
+- Restored keywords that are sellable (pack of 3 vests/rompers, wash cloth, long sleeve, white vest), which v38b had removed by mistake.

@@ -146,23 +146,23 @@ module.exports = [
   slug: "baby-vest-garmi-sardi", path: "/guides/baby-vest-garmi-sardi/", icon: "bi-thermometer-half", cat: "Seasons",
   title: "Baby Vest in Summer and Winter", h1: "Baby Vest in Garmi aur Sardi: How to Layer",
   desc: "How to use a baby vest in summer and winter in Pakistan: thin cotton layers for heat, vest plus suit or shawl for cold, and how to check the baby is comfortable.",
-  ur: "Garmi mein sirf patla cotton vest kaafi hota hai. Sardi mein vest ko inner layer banayen aur upar suit ya shawl dein. Bache ki gardan ya seene ko chhoo kar dekhein ke bahut garam ya thanda to nahi.",
+  ur: "Garmi mein sirf patla cotton vest kaafi hota hai. Sardi mein vest ko inner layer banayen aur upar suit ya shawl dein. Bache ka pet (tummy) chhoo kar dekhein ke bahut garam to nahi; haath pair thande hon to ye normal hai.",
   products: ["baby-vest-colour-xl-xxl", "baby-vest-colour-1", "super-soft-chic", "super-soft-shawl-karhai"],
   kws: ["infant winter wear", "baby winter clothes", "infant warm clothes", "newborn winter clothes pakistan", "newborn summer clothes", "winter clothes for infants"],
-  takeaways: ["In summer, a thin cotton vest with one light layer is usually enough.", "In winter, use the vest as the first layer under a suit or shawl.", "Check the baby's neck or chest, not the hands, to judge warmth.", "Always follow your doctor's advice on dressing your baby."],
+  takeaways: ["In summer, a thin cotton vest with one light layer is usually enough.", "In winter, use the vest as the first layer under a suit or shawl.", "Feel the baby's tummy, not the hands, to judge warmth.", "Always follow your doctor's advice on dressing your baby."],
   body: [
     P("A baby vest works in both seasons because it is a base layer. In summer you wear it alone or under one light layer; in winter you add a suit, jhabla set or shawl over it."),
     H("Summer (garmi)"),
     UL(["Choose thin, breathable cotton.", "Keep layers light and change clothes often if the baby sweats.", "Avoid heavy fabrics indoors."]),
     H("Winter (sardi)"),
-    UL(["Start with a cotton vest next to the skin.", "Add a suit or jhabla set, and a shawl when you go out.", "Remove a layer if the baby feels hot at the neck or chest."]),
+    UL(["Start with a cotton vest next to the skin.", "Add a suit or jhabla set, and a shawl when you go out.", "Remove a layer if the baby's tummy feels hot or the baby is sweating."]),
     H("Items that go with a vest"),
     P(`A Super Soft Chic hooded wrap is ${money(pr("super-soft-chic"))}, and a Super Soft Shawl Karhai is ${money(pr("super-soft-shawl-karhai"))}. Our Baby Suit 3 Pcs Colour sets in mint, peach and grey are ${money(pr("baby-vest-colour-mint"))} each. See our winter collection for more.`),
     H("Check comfort")
-    , P("Feel the baby's neck or chest. Cold hands and feet are common and do not always mean the baby is cold.")
+    , P("Feel the baby's tummy. Cool hands and feet are normal and do not mean the baby is cold.")
   ],
-  ref: HC,
-  faq: [["Does a newborn need a vest in winter?", "A vest is a useful base layer in winter. Add a suit or shawl over it."], ["Can a baby wear only a vest in summer?", "In warm weather a thin cotton vest alone is common, but check comfort and follow your doctor's advice."], ["How do I know if my baby is too hot?", "Check the neck or chest. If it feels hot or sweaty, remove a layer."], ["Which vest sizes do you have?", "S, M and L, and an XL + XXL pack. See the size guide."]]
+  ref: ["NHS: how to dress a newborn baby", "https://www.nhs.uk/best-start-in-life/baby/baby-basics/caring-for-your-baby/how-to-dress-a-newborn/"],
+  faq: [["Does a newborn need a vest in winter?", "A vest is a useful base layer in winter. Add a suit or shawl over it."], ["Can a baby wear only a vest in summer?", "In warm weather a thin cotton vest alone is common, but check comfort and follow your doctor's advice."], ["How do I know if my baby is too hot?", "Feel the tummy. If it feels hot or the baby is sweating, remove a layer."], ["Which vest sizes do you have?", "S, M and L, and an XL + XXL pack. See the size guide."]]
 },
 {
   slug: "newborn-baby-size-chart-pakistan", path: "/guides/newborn-baby-size-chart-pakistan/", icon: "bi-rulers", cat: "Sizing",
